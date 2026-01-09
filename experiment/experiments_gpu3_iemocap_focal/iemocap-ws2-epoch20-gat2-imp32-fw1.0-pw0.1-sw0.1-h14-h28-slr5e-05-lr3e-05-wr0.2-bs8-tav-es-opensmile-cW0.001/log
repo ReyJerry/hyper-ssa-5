@@ -1,0 +1,693 @@
+01/05/2026 22:06:41  [INFO] reader; Load encoded data from ./IEMOCAP/encoded_data.pkl
+01/05/2026 22:06:42  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/05/2026 22:06:42  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/05/2026 22:06:42  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/05/2026 22:06:42  [INFO] runner; {8}
+01/05/2026 22:06:42  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/05/2026 22:06:45  [INFO] runner; Fresh Train detected: Initializing custom decoder weights from bin...
+01/05/2026 22:06:46  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/05/2026 22:06:46  [INFO] runner; Total training steps = 26110, warmup steps = 5222
+01/05/2026 22:07:20  [INFO] reporter; step 100; step-time 0.34s; lr 9.57e-07; [resp] loss 127308.92; ppl 9574.21; acc 49.96
+01/05/2026 22:07:52  [INFO] reporter; step 200; step-time 0.32s; lr 1.91e-06; [resp] loss 75813.10; ppl 6211.94; acc 50.48
+01/05/2026 22:08:23  [INFO] reporter; step 300; step-time 0.31s; lr 2.87e-06; [resp] loss 63317.98; ppl 6919.22; acc 50.01
+01/05/2026 22:08:53  [INFO] reporter; step 400; step-time 0.30s; lr 3.83e-06; [resp] loss 39428.32; ppl 1494.67; acc 56.30
+01/05/2026 22:09:24  [INFO] reporter; step 500; step-time 0.31s; lr 4.79e-06; [resp] loss 44935.53; ppl 705.55; acc 63.38
+01/05/2026 22:09:55  [INFO] reporter; step 600; step-time 0.31s; lr 5.74e-06; [resp] loss 42439.31; ppl 365.37; acc 69.24
+01/05/2026 22:10:25  [INFO] reporter; step 700; step-time 0.31s; lr 6.70e-06; [resp] loss 36146.43; ppl 131.46; acc 70.29
+01/05/2026 22:10:56  [INFO] reporter; step 800; step-time 0.31s; lr 7.66e-06; [resp] loss 28374.12; ppl 97.17; acc 73.03
+01/05/2026 22:11:26  [INFO] reporter; step 900; step-time 0.31s; lr 8.62e-06; [resp] loss 28872.71; ppl 76.10; acc 74.13
+01/05/2026 22:11:56  [INFO] reporter; step 1000; step-time 0.29s; lr 9.57e-06; [resp] loss 19625.30; ppl 68.07; acc 74.58
+01/05/2026 22:12:25  [INFO] reporter; step 1100; step-time 0.29s; lr 1.05e-05; [resp] loss 20040.05; ppl 66.54; acc 74.24
+01/05/2026 22:12:56  [INFO] reporter; step 1200; step-time 0.31s; lr 1.15e-05; [resp] loss 29909.37; ppl 57.62; acc 74.63
+01/05/2026 22:13:27  [INFO] reporter; step 1300; step-time 0.32s; lr 1.24e-05; [resp] loss 27888.04; ppl 39.92; acc 75.12
+01/05/2026 22:13:56  [INFO] reporter; step 1400; step-time 0.28s; lr 1.34e-05; [resp] loss 14704.89; ppl 95.69; acc 73.36
+01/05/2026 22:14:24  [INFO] reporter; step 1500; step-time 0.28s; lr 1.44e-05; [resp] loss 9963.85; ppl 24.88; acc 77.32
+01/05/2026 22:14:53  [INFO] reporter; step 1600; step-time 0.30s; lr 1.53e-05; [resp] loss 31660.55; ppl 145.76; acc 74.54
+01/05/2026 22:15:24  [INFO] reporter; step 1700; step-time 0.31s; lr 1.63e-05; [resp] loss 25426.74; ppl 35.38; acc 76.61
+01/05/2026 22:15:52  [INFO] reporter; step 1800; step-time 0.28s; lr 1.72e-05; [resp] loss 11433.68; ppl 39.98; acc 77.97
+01/05/2026 22:16:23  [INFO] reporter; step 1900; step-time 0.32s; lr 1.82e-05; [resp] loss 32184.72; ppl 46.11; acc 76.85
+01/05/2026 22:16:53  [INFO] reporter; step 2000; step-time 0.29s; lr 1.91e-05; [resp] loss 15768.37; ppl 31.09; acc 77.07
+01/05/2026 22:17:22  [INFO] reporter; step 2100; step-time 0.30s; lr 2.01e-05; [resp] loss 26185.12; ppl 106.35; acc 74.21
+01/05/2026 22:17:55  [INFO] reporter; step 2200; step-time 0.32s; lr 2.11e-05; [resp] loss 34203.25; ppl 35.95; acc 76.58
+01/05/2026 22:18:27  [INFO] reporter; step 2300; step-time 0.32s; lr 2.20e-05; [resp] loss 33056.15; ppl 48.31; acc 76.16
+01/05/2026 22:18:58  [INFO] reporter; step 2400; step-time 0.31s; lr 2.30e-05; [resp] loss 20145.93; ppl 21.44; acc 76.99
+01/05/2026 22:19:28  [INFO] reporter; step 2500; step-time 0.31s; lr 2.39e-05; [resp] loss 28923.92; ppl 38.27; acc 77.46
+01/05/2026 22:20:01  [INFO] reporter; step 2600; step-time 0.33s; lr 2.49e-05; [resp] loss 38556.58; ppl 28.32; acc 77.07
+01/05/2026 22:20:05  [INFO] runner; done 1/20 epoch
+01/05/2026 22:20:07  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch1
+01/05/2026 22:20:41  [INFO] reporter; [Validation] [resp] loss 173151.10; ppl 31.23; acc 81.68
+01/05/2026 22:21:06  [INFO] reporter; step 2700; step-time 0.28s; lr 2.59e-05; [resp] loss 8954.46; ppl 13.49; acc 80.09
+01/05/2026 22:21:36  [INFO] reporter; step 2800; step-time 0.30s; lr 2.68e-05; [resp] loss 22929.85; ppl 44.40; acc 78.03
+01/05/2026 22:22:06  [INFO] reporter; step 2900; step-time 0.30s; lr 2.78e-05; [resp] loss 16604.60; ppl 23.35; acc 78.14
+01/05/2026 22:22:38  [INFO] reporter; step 3000; step-time 0.32s; lr 2.87e-05; [resp] loss 29012.83; ppl 28.98; acc 78.30
+01/05/2026 22:23:09  [INFO] reporter; step 3100; step-time 0.31s; lr 2.97e-05; [resp] loss 22720.06; ppl 26.75; acc 78.14
+01/05/2026 22:23:38  [INFO] reporter; step 3200; step-time 0.29s; lr 3.06e-05; [resp] loss 16254.86; ppl 28.82; acc 78.72
+01/05/2026 22:24:10  [INFO] reporter; step 3300; step-time 0.32s; lr 3.16e-05; [resp] loss 33018.01; ppl 34.42; acc 77.12
+01/05/2026 22:24:40  [INFO] reporter; step 3400; step-time 0.30s; lr 3.26e-05; [resp] loss 19263.62; ppl 16.85; acc 79.27
+01/05/2026 22:25:11  [INFO] reporter; step 3500; step-time 0.30s; lr 3.35e-05; [resp] loss 23744.30; ppl 38.37; acc 76.05
+01/05/2026 22:25:40  [INFO] reporter; step 3600; step-time 0.29s; lr 3.45e-05; [resp] loss 15229.99; ppl 27.65; acc 77.92
+01/05/2026 22:26:08  [INFO] reporter; step 3700; step-time 0.28s; lr 3.54e-05; [resp] loss 12112.44; ppl 30.80; acc 78.13
+01/05/2026 22:26:37  [INFO] reporter; step 3800; step-time 0.29s; lr 3.64e-05; [resp] loss 11807.91; ppl 14.62; acc 80.21
+01/05/2026 22:27:08  [INFO] reporter; step 3900; step-time 0.31s; lr 3.73e-05; [resp] loss 25443.52; ppl 31.46; acc 79.18
+01/05/2026 22:27:43  [INFO] reporter; step 4000; step-time 0.34s; lr 3.83e-05; [resp] loss 40364.30; ppl 17.17; acc 78.07
+01/05/2026 22:28:15  [INFO] reporter; step 4100; step-time 0.32s; lr 3.93e-05; [resp] loss 26947.26; ppl 18.85; acc 78.85
+01/05/2026 22:28:46  [INFO] reporter; step 4200; step-time 0.31s; lr 4.02e-05; [resp] loss 25731.14; ppl 21.39; acc 78.65
+01/05/2026 22:29:16  [INFO] reporter; step 4300; step-time 0.30s; lr 4.12e-05; [resp] loss 20208.89; ppl 21.65; acc 77.66
+01/05/2026 22:29:48  [INFO] reporter; step 4400; step-time 0.32s; lr 4.21e-05; [resp] loss 29145.99; ppl 18.54; acc 77.32
+01/05/2026 22:30:19  [INFO] reporter; step 4500; step-time 0.31s; lr 4.31e-05; [resp] loss 19584.47; ppl 16.78; acc 79.68
+01/05/2026 22:30:47  [INFO] reporter; step 4600; step-time 0.28s; lr 4.40e-05; [resp] loss 12160.44; ppl 33.20; acc 78.34
+01/05/2026 22:31:17  [INFO] reporter; step 4700; step-time 0.30s; lr 4.50e-05; [resp] loss 19774.42; ppl 40.80; acc 78.08
+01/05/2026 22:31:49  [INFO] reporter; step 4800; step-time 0.32s; lr 4.60e-05; [resp] loss 25586.11; ppl 13.97; acc 79.82
+01/05/2026 22:32:20  [INFO] reporter; step 4900; step-time 0.30s; lr 4.69e-05; [resp] loss 18415.38; ppl 21.04; acc 79.34
+01/05/2026 22:32:48  [INFO] reporter; step 5000; step-time 0.28s; lr 4.79e-05; [resp] loss 10735.87; ppl 27.94; acc 79.16
+01/05/2026 22:33:20  [INFO] reporter; step 5100; step-time 0.32s; lr 4.88e-05; [resp] loss 21558.45; ppl 14.66; acc 80.10
+01/05/2026 22:33:53  [INFO] reporter; step 5200; step-time 0.33s; lr 4.98e-05; [resp] loss 33309.07; ppl 18.84; acc 78.64
+01/05/2026 22:33:59  [INFO] runner; done 2/20 epoch
+01/05/2026 22:34:01  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch2
+01/05/2026 22:34:35  [INFO] reporter; [Validation] [resp] loss 92847.98; ppl 6.33; acc 81.42
+01/05/2026 22:35:00  [INFO] reporter; step 5300; step-time 0.31s; lr 4.98e-05; [resp] loss 24131.67; ppl 21.43; acc 78.04
+01/05/2026 22:35:30  [INFO] reporter; step 5400; step-time 0.31s; lr 4.96e-05; [resp] loss 21816.76; ppl 21.04; acc 78.65
+01/05/2026 22:36:00  [INFO] reporter; step 5500; step-time 0.30s; lr 4.93e-05; [resp] loss 14956.89; ppl 12.50; acc 79.73
+01/05/2026 22:36:30  [INFO] reporter; step 5600; step-time 0.30s; lr 4.91e-05; [resp] loss 17061.31; ppl 21.28; acc 79.16
+01/05/2026 22:37:01  [INFO] reporter; step 5700; step-time 0.31s; lr 4.89e-05; [resp] loss 17960.71; ppl 9.61; acc 80.68
+01/05/2026 22:37:31  [INFO] reporter; step 5800; step-time 0.31s; lr 4.86e-05; [resp] loss 18145.94; ppl 13.64; acc 80.17
+01/05/2026 22:38:01  [INFO] reporter; step 5900; step-time 0.29s; lr 4.84e-05; [resp] loss 16281.29; ppl 21.96; acc 79.77
+01/05/2026 22:38:31  [INFO] reporter; step 6000; step-time 0.30s; lr 4.81e-05; [resp] loss 16378.52; ppl 10.36; acc 80.73
+01/05/2026 22:39:00  [INFO] reporter; step 6100; step-time 0.29s; lr 4.79e-05; [resp] loss 10175.19; ppl 9.62; acc 81.56
+01/05/2026 22:39:28  [INFO] reporter; step 6200; step-time 0.28s; lr 4.77e-05; [resp] loss 10181.88; ppl 26.70; acc 80.35
+01/05/2026 22:39:59  [INFO] reporter; step 6300; step-time 0.31s; lr 4.74e-05; [resp] loss 17945.48; ppl 12.53; acc 80.34
+01/05/2026 22:40:29  [INFO] reporter; step 6400; step-time 0.30s; lr 4.72e-05; [resp] loss 13861.43; ppl 9.35; acc 81.40
+01/05/2026 22:41:02  [INFO] reporter; step 6500; step-time 0.34s; lr 4.69e-05; [resp] loss 33515.72; ppl 11.35; acc 80.94
+01/05/2026 22:41:32  [INFO] reporter; step 6600; step-time 0.30s; lr 4.67e-05; [resp] loss 14858.53; ppl 12.80; acc 80.63
+01/05/2026 22:42:02  [INFO] reporter; step 6700; step-time 0.30s; lr 4.65e-05; [resp] loss 16933.64; ppl 17.73; acc 81.15
+01/05/2026 22:42:33  [INFO] reporter; step 6800; step-time 0.31s; lr 4.62e-05; [resp] loss 18603.96; ppl 10.72; acc 81.96
+01/05/2026 22:43:01  [INFO] reporter; step 6900; step-time 0.28s; lr 4.60e-05; [resp] loss 7812.80; ppl 11.83; acc 81.72
+01/05/2026 22:43:32  [INFO] reporter; step 7000; step-time 0.31s; lr 4.57e-05; [resp] loss 20794.46; ppl 11.78; acc 81.12
+01/05/2026 22:44:02  [INFO] reporter; step 7100; step-time 0.30s; lr 4.55e-05; [resp] loss 17528.21; ppl 16.90; acc 79.66
+01/05/2026 22:44:32  [INFO] reporter; step 7200; step-time 0.30s; lr 4.53e-05; [resp] loss 17534.16; ppl 15.58; acc 79.69
+01/05/2026 22:45:01  [INFO] reporter; step 7300; step-time 0.29s; lr 4.50e-05; [resp] loss 10475.02; ppl 11.37; acc 80.81
+01/05/2026 22:45:32  [INFO] reporter; step 7400; step-time 0.31s; lr 4.48e-05; [resp] loss 25491.93; ppl 20.56; acc 80.46
+01/05/2026 22:46:03  [INFO] reporter; step 7500; step-time 0.32s; lr 4.45e-05; [resp] loss 21035.07; ppl 13.73; acc 81.44
+01/05/2026 22:46:36  [INFO] reporter; step 7600; step-time 0.32s; lr 4.43e-05; [resp] loss 23602.04; ppl 13.33; acc 80.84
+01/05/2026 22:47:07  [INFO] reporter; step 7700; step-time 0.32s; lr 4.41e-05; [resp] loss 22758.03; ppl 14.02; acc 79.74
+01/05/2026 22:47:39  [INFO] reporter; step 7800; step-time 0.32s; lr 4.38e-05; [resp] loss 18333.08; ppl 7.42; acc 82.79
+01/05/2026 22:47:48  [INFO] runner; done 3/20 epoch
+01/05/2026 22:47:51  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch3
+01/05/2026 22:48:25  [INFO] reporter; [Validation] [resp] loss 114504.45; ppl 9.74; acc 85.30
+01/05/2026 22:48:43  [INFO] reporter; step 7900; step-time 0.28s; lr 4.36e-05; [resp] loss 5686.37; ppl 6.26; acc 84.23
+01/05/2026 22:49:11  [INFO] reporter; step 8000; step-time 0.28s; lr 4.34e-05; [resp] loss 6666.76; ppl 8.59; acc 83.58
+01/05/2026 22:49:39  [INFO] reporter; step 8100; step-time 0.28s; lr 4.31e-05; [resp] loss 9494.60; ppl 21.39; acc 83.29
+01/05/2026 22:50:11  [INFO] reporter; step 8200; step-time 0.32s; lr 4.29e-05; [resp] loss 22341.82; ppl 12.21; acc 82.38
+01/05/2026 22:50:42  [INFO] reporter; step 8300; step-time 0.31s; lr 4.26e-05; [resp] loss 18708.74; ppl 11.63; acc 82.91
+01/05/2026 22:51:15  [INFO] reporter; step 8400; step-time 0.33s; lr 4.24e-05; [resp] loss 22549.73; ppl 9.44; acc 82.33
+01/05/2026 22:51:44  [INFO] reporter; step 8500; step-time 0.28s; lr 4.22e-05; [resp] loss 9251.14; ppl 10.89; acc 83.54
+01/05/2026 22:52:17  [INFO] reporter; step 8600; step-time 0.33s; lr 4.19e-05; [resp] loss 33278.84; ppl 15.15; acc 81.57
+01/05/2026 22:52:46  [INFO] reporter; step 8700; step-time 0.29s; lr 4.17e-05; [resp] loss 10566.42; ppl 9.15; acc 82.20
+01/05/2026 22:53:14  [INFO] reporter; step 8800; step-time 0.28s; lr 4.14e-05; [resp] loss 6678.92; ppl 8.62; acc 83.97
+01/05/2026 22:53:43  [INFO] reporter; step 8900; step-time 0.29s; lr 4.12e-05; [resp] loss 9224.61; ppl 8.64; acc 83.40
+01/05/2026 22:54:13  [INFO] reporter; step 9000; step-time 0.30s; lr 4.10e-05; [resp] loss 12813.25; ppl 12.24; acc 83.71
+01/05/2026 22:54:45  [INFO] reporter; step 9100; step-time 0.32s; lr 4.07e-05; [resp] loss 21972.38; ppl 12.02; acc 82.61
+01/05/2026 22:55:16  [INFO] reporter; step 9200; step-time 0.31s; lr 4.05e-05; [resp] loss 13732.70; ppl 9.16; acc 83.85
+01/05/2026 22:55:46  [INFO] reporter; step 9300; step-time 0.30s; lr 4.02e-05; [resp] loss 14808.79; ppl 10.90; acc 82.65
+01/05/2026 22:56:17  [INFO] reporter; step 9400; step-time 0.30s; lr 4.00e-05; [resp] loss 15987.63; ppl 10.89; acc 82.30
+01/05/2026 22:56:49  [INFO] reporter; step 9500; step-time 0.33s; lr 3.98e-05; [resp] loss 26384.04; ppl 11.15; acc 81.57
+01/05/2026 22:57:23  [INFO] reporter; step 9600; step-time 0.33s; lr 3.95e-05; [resp] loss 22101.16; ppl 7.09; acc 83.14
+01/05/2026 22:57:55  [INFO] reporter; step 9700; step-time 0.33s; lr 3.93e-05; [resp] loss 23473.92; ppl 8.98; acc 82.46
+01/05/2026 22:58:27  [INFO] reporter; step 9800; step-time 0.32s; lr 3.90e-05; [resp] loss 21163.45; ppl 12.30; acc 81.96
+01/05/2026 22:58:57  [INFO] reporter; step 9900; step-time 0.30s; lr 3.88e-05; [resp] loss 14930.73; ppl 11.11; acc 81.53
+01/05/2026 22:59:26  [INFO] reporter; step 10000; step-time 0.28s; lr 3.86e-05; [resp] loss 9930.98; ppl 11.75; acc 82.88
+01/05/2026 22:59:56  [INFO] reporter; step 10100; step-time 0.30s; lr 3.83e-05; [resp] loss 10512.46; ppl 5.85; acc 84.61
+01/05/2026 23:00:27  [INFO] reporter; step 10200; step-time 0.31s; lr 3.81e-05; [resp] loss 18546.92; ppl 12.89; acc 82.95
+01/05/2026 23:00:57  [INFO] reporter; step 10300; step-time 0.30s; lr 3.78e-05; [resp] loss 15954.19; ppl 12.46; acc 82.59
+01/05/2026 23:01:29  [INFO] reporter; step 10400; step-time 0.32s; lr 3.76e-05; [resp] loss 26331.16; ppl 13.65; acc 81.87
+01/05/2026 23:01:43  [INFO] runner; done 4/20 epoch
+01/05/2026 23:01:45  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch4
+01/05/2026 23:02:19  [INFO] reporter; [Validation] [resp] loss 114216.60; ppl 9.68; acc 87.89
+01/05/2026 23:02:40  [INFO] reporter; step 10500; step-time 0.34s; lr 3.74e-05; [resp] loss 34264.03; ppl 11.66; acc 82.05
+01/05/2026 23:03:12  [INFO] reporter; step 10600; step-time 0.33s; lr 3.71e-05; [resp] loss 22233.38; ppl 9.21; acc 83.11
+01/05/2026 23:03:41  [INFO] reporter; step 10700; step-time 0.29s; lr 3.69e-05; [resp] loss 8190.15; ppl 6.98; acc 84.61
+01/05/2026 23:04:11  [INFO] reporter; step 10800; step-time 0.30s; lr 3.66e-05; [resp] loss 12770.48; ppl 9.86; acc 83.44
+01/05/2026 23:04:40  [INFO] reporter; step 10900; step-time 0.29s; lr 3.64e-05; [resp] loss 8364.77; ppl 6.51; acc 84.77
+01/05/2026 23:05:14  [INFO] reporter; step 11000; step-time 0.34s; lr 3.62e-05; [resp] loss 28060.04; ppl 8.59; acc 83.01
+01/05/2026 23:05:42  [INFO] reporter; step 11100; step-time 0.29s; lr 3.59e-05; [resp] loss 7731.94; ppl 6.34; acc 83.97
+01/05/2026 23:06:13  [INFO] reporter; step 11200; step-time 0.30s; lr 3.57e-05; [resp] loss 14679.20; ppl 10.19; acc 82.13
+01/05/2026 23:06:43  [INFO] reporter; step 11300; step-time 0.31s; lr 3.55e-05; [resp] loss 11901.53; ppl 6.12; acc 83.67
+01/05/2026 23:07:13  [INFO] reporter; step 11400; step-time 0.30s; lr 3.52e-05; [resp] loss 11837.65; ppl 7.46; acc 84.07
+01/05/2026 23:07:43  [INFO] reporter; step 11500; step-time 0.29s; lr 3.50e-05; [resp] loss 11336.59; ppl 12.45; acc 82.91
+01/05/2026 23:08:13  [INFO] reporter; step 11600; step-time 0.31s; lr 3.47e-05; [resp] loss 16232.80; ppl 10.47; acc 82.96
+01/05/2026 23:08:42  [INFO] reporter; step 11700; step-time 0.29s; lr 3.45e-05; [resp] loss 12613.57; ppl 15.07; acc 83.55
+01/05/2026 23:09:14  [INFO] reporter; step 11800; step-time 0.31s; lr 3.43e-05; [resp] loss 20054.68; ppl 11.81; acc 83.37
+01/05/2026 23:09:48  [INFO] reporter; step 11900; step-time 0.35s; lr 3.40e-05; [resp] loss 29649.09; ppl 7.52; acc 83.95
+01/05/2026 23:10:18  [INFO] reporter; step 12000; step-time 0.30s; lr 3.38e-05; [resp] loss 11210.07; ppl 7.29; acc 83.71
+01/05/2026 23:10:50  [INFO] reporter; step 12100; step-time 0.32s; lr 3.35e-05; [resp] loss 21972.33; ppl 10.45; acc 82.26
+01/05/2026 23:11:18  [INFO] reporter; step 12200; step-time 0.28s; lr 3.33e-05; [resp] loss 8325.63; ppl 7.89; acc 83.87
+01/05/2026 23:11:46  [INFO] reporter; step 12300; step-time 0.28s; lr 3.31e-05; [resp] loss 6183.03; ppl 7.35; acc 84.26
+01/05/2026 23:12:15  [INFO] reporter; step 12400; step-time 0.29s; lr 3.28e-05; [resp] loss 10866.09; ppl 9.46; acc 84.57
+01/05/2026 23:12:44  [INFO] reporter; step 12500; step-time 0.28s; lr 3.26e-05; [resp] loss 10950.17; ppl 17.26; acc 82.67
+01/05/2026 23:13:13  [INFO] reporter; step 12600; step-time 0.30s; lr 3.23e-05; [resp] loss 13220.27; ppl 9.01; acc 84.60
+01/05/2026 23:13:43  [INFO] reporter; step 12700; step-time 0.29s; lr 3.21e-05; [resp] loss 10969.26; ppl 8.43; acc 85.00
+01/05/2026 23:14:14  [INFO] reporter; step 12800; step-time 0.31s; lr 3.19e-05; [resp] loss 20783.18; ppl 15.43; acc 82.75
+01/05/2026 23:14:46  [INFO] reporter; step 12900; step-time 0.33s; lr 3.16e-05; [resp] loss 22906.26; ppl 9.02; acc 84.26
+01/05/2026 23:15:16  [INFO] reporter; step 13000; step-time 0.30s; lr 3.14e-05; [resp] loss 17404.27; ppl 15.68; acc 81.82
+01/05/2026 23:15:33  [INFO] runner; done 5/20 epoch
+01/05/2026 23:15:36  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch5
+01/05/2026 23:16:09  [INFO] reporter; [Validation] [resp] loss 81880.54; ppl 5.09; acc 85.91
+01/05/2026 23:16:26  [INFO] reporter; step 13100; step-time 0.33s; lr 3.11e-05; [resp] loss 25558.71; ppl 8.91; acc 82.85
+01/05/2026 23:16:58  [INFO] reporter; step 13200; step-time 0.32s; lr 3.09e-05; [resp] loss 23404.21; ppl 9.79; acc 82.94
+01/05/2026 23:17:32  [INFO] reporter; step 13300; step-time 0.34s; lr 3.07e-05; [resp] loss 23236.25; ppl 6.61; acc 84.79
+01/05/2026 23:18:04  [INFO] reporter; step 13400; step-time 0.32s; lr 3.04e-05; [resp] loss 17028.65; ppl 7.53; acc 84.31
+01/05/2026 23:18:34  [INFO] reporter; step 13500; step-time 0.30s; lr 3.02e-05; [resp] loss 12587.40; ppl 9.31; acc 84.14
+01/05/2026 23:19:07  [INFO] reporter; step 13600; step-time 0.33s; lr 2.99e-05; [resp] loss 25893.02; ppl 8.70; acc 82.73
+01/05/2026 23:19:37  [INFO] reporter; step 13700; step-time 0.30s; lr 2.97e-05; [resp] loss 12086.28; ppl 7.02; acc 84.76
+01/05/2026 23:20:06  [INFO] reporter; step 13800; step-time 0.28s; lr 2.95e-05; [resp] loss 7717.28; ppl 9.42; acc 83.70
+01/05/2026 23:20:34  [INFO] reporter; step 13900; step-time 0.28s; lr 2.92e-05; [resp] loss 7054.30; ppl 6.36; acc 87.07
+01/05/2026 23:21:02  [INFO] reporter; step 14000; step-time 0.28s; lr 2.90e-05; [resp] loss 8267.06; ppl 14.39; acc 83.03
+01/05/2026 23:21:32  [INFO] reporter; step 14100; step-time 0.30s; lr 2.87e-05; [resp] loss 13634.34; ppl 9.12; acc 85.25
+01/05/2026 23:22:01  [INFO] reporter; step 14200; step-time 0.29s; lr 2.85e-05; [resp] loss 9965.46; ppl 8.06; acc 83.91
+01/05/2026 23:22:33  [INFO] reporter; step 14300; step-time 0.32s; lr 2.83e-05; [resp] loss 20134.79; ppl 8.97; acc 84.29
+01/05/2026 23:23:05  [INFO] reporter; step 14400; step-time 0.33s; lr 2.80e-05; [resp] loss 15886.09; ppl 6.19; acc 84.79
+01/05/2026 23:23:38  [INFO] reporter; step 14500; step-time 0.33s; lr 2.78e-05; [resp] loss 28558.57; ppl 13.90; acc 82.21
+01/05/2026 23:24:11  [INFO] reporter; step 14600; step-time 0.33s; lr 2.76e-05; [resp] loss 18741.83; ppl 6.14; acc 84.98
+01/05/2026 23:24:41  [INFO] reporter; step 14700; step-time 0.30s; lr 2.73e-05; [resp] loss 10933.60; ppl 7.59; acc 83.35
+01/05/2026 23:25:09  [INFO] reporter; step 14800; step-time 0.28s; lr 2.71e-05; [resp] loss 10206.06; ppl 13.64; acc 82.46
+01/05/2026 23:25:41  [INFO] reporter; step 14900; step-time 0.32s; lr 2.68e-05; [resp] loss 19408.66; ppl 7.84; acc 84.20
+01/05/2026 23:26:09  [INFO] reporter; step 15000; step-time 0.28s; lr 2.66e-05; [resp] loss 6662.66; ppl 8.58; acc 84.74
+01/05/2026 23:26:38  [INFO] reporter; step 15100; step-time 0.29s; lr 2.64e-05; [resp] loss 10347.37; ppl 10.67; acc 84.40
+01/05/2026 23:27:07  [INFO] reporter; step 15200; step-time 0.30s; lr 2.61e-05; [resp] loss 12334.69; ppl 11.84; acc 84.51
+01/05/2026 23:27:38  [INFO] reporter; step 15300; step-time 0.31s; lr 2.59e-05; [resp] loss 15797.06; ppl 10.14; acc 84.55
+01/05/2026 23:28:06  [INFO] reporter; step 15400; step-time 0.28s; lr 2.56e-05; [resp] loss 7907.79; ppl 8.69; acc 84.36
+01/05/2026 23:28:36  [INFO] reporter; step 15500; step-time 0.29s; lr 2.54e-05; [resp] loss 9355.12; ppl 7.28; acc 83.85
+01/05/2026 23:29:06  [INFO] reporter; step 15600; step-time 0.30s; lr 2.52e-05; [resp] loss 13958.84; ppl 9.50; acc 83.95
+01/05/2026 23:29:26  [INFO] runner; done 6/20 epoch
+01/05/2026 23:29:29  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch6
+01/05/2026 23:30:02  [INFO] reporter; [Validation] [resp] loss 87207.93; ppl 5.66; acc 87.15
+01/05/2026 23:30:13  [INFO] reporter; step 15700; step-time 0.31s; lr 2.49e-05; [resp] loss 14763.71; ppl 7.65; acc 84.60
+01/05/2026 23:30:45  [INFO] reporter; step 15800; step-time 0.32s; lr 2.47e-05; [resp] loss 23784.11; ppl 10.75; acc 83.65
+01/05/2026 23:31:17  [INFO] reporter; step 15900; step-time 0.31s; lr 2.44e-05; [resp] loss 15142.29; ppl 5.95; acc 84.79
+01/05/2026 23:31:47  [INFO] reporter; step 16000; step-time 0.31s; lr 2.42e-05; [resp] loss 14657.60; ppl 7.54; acc 83.76
+01/05/2026 23:32:17  [INFO] reporter; step 16100; step-time 0.30s; lr 2.40e-05; [resp] loss 11398.76; ppl 7.22; acc 84.95
+01/05/2026 23:32:46  [INFO] reporter; step 16200; step-time 0.29s; lr 2.37e-05; [resp] loss 10700.90; ppl 9.01; acc 83.09
+01/05/2026 23:33:17  [INFO] reporter; step 16300; step-time 0.31s; lr 2.35e-05; [resp] loss 14271.53; ppl 6.98; acc 84.13
+01/05/2026 23:33:46  [INFO] reporter; step 16400; step-time 0.29s; lr 2.32e-05; [resp] loss 6257.86; ppl 5.16; acc 86.31
+01/05/2026 23:34:18  [INFO] reporter; step 16500; step-time 0.32s; lr 2.30e-05; [resp] loss 23947.46; ppl 9.15; acc 83.67
+01/05/2026 23:34:53  [INFO] reporter; step 16600; step-time 0.34s; lr 2.28e-05; [resp] loss 21104.74; ppl 5.18; acc 85.74
+01/05/2026 23:35:21  [INFO] reporter; step 16700; step-time 0.28s; lr 2.25e-05; [resp] loss 6954.55; ppl 9.43; acc 84.84
+01/05/2026 23:35:51  [INFO] reporter; step 16800; step-time 0.30s; lr 2.23e-05; [resp] loss 13721.70; ppl 9.68; acc 84.17
+01/05/2026 23:36:21  [INFO] reporter; step 16900; step-time 0.30s; lr 2.20e-05; [resp] loss 11258.46; ppl 7.05; acc 85.45
+01/05/2026 23:36:49  [INFO] reporter; step 17000; step-time 0.28s; lr 2.18e-05; [resp] loss 5513.42; ppl 5.92; acc 85.35
+01/05/2026 23:37:19  [INFO] reporter; step 17100; step-time 0.30s; lr 2.16e-05; [resp] loss 16029.36; ppl 10.96; acc 83.99
+01/05/2026 23:37:53  [INFO] reporter; step 17200; step-time 0.34s; lr 2.13e-05; [resp] loss 23976.73; ppl 7.05; acc 85.25
+01/05/2026 23:38:22  [INFO] reporter; step 17300; step-time 0.29s; lr 2.11e-05; [resp] loss 11373.06; ppl 12.78; acc 82.93
+01/05/2026 23:38:53  [INFO] reporter; step 17400; step-time 0.31s; lr 2.08e-05; [resp] loss 14285.42; ppl 9.37; acc 84.56
+01/05/2026 23:39:20  [INFO] reporter; step 17500; step-time 0.28s; lr 2.06e-05; [resp] loss 6071.00; ppl 7.09; acc 85.94
+01/05/2026 23:39:50  [INFO] reporter; step 17600; step-time 0.30s; lr 2.04e-05; [resp] loss 10956.82; ppl 8.10; acc 85.32
+01/05/2026 23:40:22  [INFO] reporter; step 17700; step-time 0.31s; lr 2.01e-05; [resp] loss 14306.79; ppl 6.90; acc 85.52
+01/05/2026 23:40:50  [INFO] reporter; step 17800; step-time 0.28s; lr 1.99e-05; [resp] loss 7793.18; ppl 9.07; acc 83.93
+01/05/2026 23:41:25  [INFO] reporter; step 17900; step-time 0.35s; lr 1.97e-05; [resp] loss 31866.90; ppl 8.11; acc 84.77
+01/05/2026 23:41:54  [INFO] reporter; step 18000; step-time 0.29s; lr 1.94e-05; [resp] loss 9829.38; ppl 11.46; acc 82.58
+01/05/2026 23:42:25  [INFO] reporter; step 18100; step-time 0.31s; lr 1.92e-05; [resp] loss 19897.00; ppl 10.97; acc 82.33
+01/05/2026 23:42:57  [INFO] reporter; step 18200; step-time 0.32s; lr 1.89e-05; [resp] loss 14346.20; ppl 5.22; acc 86.42
+01/05/2026 23:43:19  [INFO] runner; done 7/20 epoch
+01/05/2026 23:43:21  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch7
+01/05/2026 23:43:55  [INFO] reporter; [Validation] [resp] loss 90282.76; ppl 6.02; acc 87.51
+01/05/2026 23:44:02  [INFO] reporter; step 18300; step-time 0.28s; lr 1.87e-05; [resp] loss 5655.40; ppl 6.20; acc 85.39
+01/05/2026 23:44:35  [INFO] reporter; step 18400; step-time 0.33s; lr 1.85e-05; [resp] loss 24957.05; ppl 6.86; acc 85.42
+01/05/2026 23:45:05  [INFO] reporter; step 18500; step-time 0.30s; lr 1.82e-05; [resp] loss 12029.12; ppl 9.80; acc 84.61
+01/05/2026 23:45:33  [INFO] reporter; step 18600; step-time 0.28s; lr 1.80e-05; [resp] loss 6791.83; ppl 8.94; acc 84.48
+01/05/2026 23:46:02  [INFO] reporter; step 18700; step-time 0.29s; lr 1.77e-05; [resp] loss 7592.06; ppl 6.14; acc 85.85
+01/05/2026 23:46:32  [INFO] reporter; step 18800; step-time 0.30s; lr 1.75e-05; [resp] loss 12099.21; ppl 7.48; acc 85.42
+01/05/2026 23:47:06  [INFO] reporter; step 18900; step-time 0.34s; lr 1.73e-05; [resp] loss 24378.83; ppl 7.40; acc 85.26
+01/05/2026 23:47:35  [INFO] reporter; step 19000; step-time 0.29s; lr 1.70e-05; [resp] loss 7266.00; ppl 4.58; acc 86.26
+01/05/2026 23:48:03  [INFO] reporter; step 19100; step-time 0.28s; lr 1.68e-05; [resp] loss 8566.00; ppl 10.40; acc 84.83
+01/05/2026 23:48:33  [INFO] reporter; step 19200; step-time 0.30s; lr 1.65e-05; [resp] loss 12362.70; ppl 7.34; acc 85.76
+01/05/2026 23:49:04  [INFO] reporter; step 19300; step-time 0.31s; lr 1.63e-05; [resp] loss 13793.10; ppl 7.56; acc 85.44
+01/05/2026 23:49:36  [INFO] reporter; step 19400; step-time 0.33s; lr 1.61e-05; [resp] loss 20686.14; ppl 8.05; acc 84.94
+01/05/2026 23:50:08  [INFO] reporter; step 19500; step-time 0.32s; lr 1.58e-05; [resp] loss 15156.11; ppl 6.20; acc 85.29
+01/05/2026 23:50:39  [INFO] reporter; step 19600; step-time 0.31s; lr 1.56e-05; [resp] loss 14126.78; ppl 7.32; acc 85.63
+01/05/2026 23:51:10  [INFO] reporter; step 19700; step-time 0.32s; lr 1.53e-05; [resp] loss 15847.11; ppl 6.55; acc 84.89
+01/05/2026 23:51:44  [INFO] reporter; step 19800; step-time 0.34s; lr 1.51e-05; [resp] loss 28630.39; ppl 7.93; acc 84.10
+01/05/2026 23:52:17  [INFO] reporter; step 19900; step-time 0.33s; lr 1.49e-05; [resp] loss 23441.31; ppl 8.62; acc 83.39
+01/05/2026 23:52:49  [INFO] reporter; step 20000; step-time 0.33s; lr 1.46e-05; [resp] loss 16814.02; ppl 4.88; acc 85.80
+01/05/2026 23:53:17  [INFO] reporter; step 20100; step-time 0.28s; lr 1.44e-05; [resp] loss 6882.63; ppl 9.21; acc 85.42
+01/05/2026 23:53:47  [INFO] reporter; step 20200; step-time 0.30s; lr 1.41e-05; [resp] loss 10934.76; ppl 7.59; acc 85.08
+01/05/2026 23:54:16  [INFO] reporter; step 20300; step-time 0.29s; lr 1.39e-05; [resp] loss 8669.59; ppl 5.81; acc 86.02
+01/05/2026 23:54:47  [INFO] reporter; step 20400; step-time 0.31s; lr 1.37e-05; [resp] loss 13438.50; ppl 6.93; acc 85.37
+01/05/2026 23:55:15  [INFO] reporter; step 20500; step-time 0.28s; lr 1.34e-05; [resp] loss 4724.87; ppl 4.59; acc 86.90
+01/05/2026 23:55:46  [INFO] reporter; step 20600; step-time 0.31s; lr 1.32e-05; [resp] loss 16209.41; ppl 8.52; acc 84.78
+01/05/2026 23:56:15  [INFO] reporter; step 20700; step-time 0.29s; lr 1.30e-05; [resp] loss 10739.82; ppl 7.49; acc 85.88
+01/05/2026 23:56:44  [INFO] reporter; step 20800; step-time 0.29s; lr 1.27e-05; [resp] loss 7868.13; ppl 6.21; acc 85.80
+01/05/2026 23:57:10  [INFO] runner; done 8/20 epoch
+01/05/2026 23:57:12  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch8
+01/05/2026 23:57:46  [INFO] reporter; [Validation] [resp] loss 78165.64; ppl 4.73; acc 89.00
+01/05/2026 23:57:50  [INFO] reporter; step 20900; step-time 0.30s; lr 1.25e-05; [resp] loss 13310.18; ppl 10.72; acc 83.27
+01/05/2026 23:58:25  [INFO] reporter; step 21000; step-time 0.35s; lr 1.22e-05; [resp] loss 29220.02; ppl 6.30; acc 85.31
+01/05/2026 23:58:56  [INFO] reporter; step 21100; step-time 0.31s; lr 1.20e-05; [resp] loss 13398.40; ppl 7.61; acc 85.66
+01/05/2026 23:59:24  [INFO] reporter; step 21200; step-time 0.29s; lr 1.18e-05; [resp] loss 9075.04; ppl 8.61; acc 84.04
+01/05/2026 23:59:55  [INFO] reporter; step 21300; step-time 0.31s; lr 1.15e-05; [resp] loss 11807.40; ppl 5.69; acc 85.87
+01/06/2026 00:00:25  [INFO] reporter; step 21400; step-time 0.30s; lr 1.13e-05; [resp] loss 13055.24; ppl 8.67; acc 84.98
+01/06/2026 00:00:54  [INFO] reporter; step 21500; step-time 0.29s; lr 1.10e-05; [resp] loss 6563.42; ppl 4.69; acc 86.51
+01/06/2026 00:01:22  [INFO] reporter; step 21600; step-time 0.28s; lr 1.08e-05; [resp] loss 6167.33; ppl 7.31; acc 85.87
+01/06/2026 00:01:53  [INFO] reporter; step 21700; step-time 0.31s; lr 1.06e-05; [resp] loss 15194.79; ppl 7.98; acc 84.42
+01/06/2026 00:02:22  [INFO] reporter; step 21800; step-time 0.29s; lr 1.03e-05; [resp] loss 8632.69; ppl 6.10; acc 86.41
+01/06/2026 00:02:52  [INFO] reporter; step 21900; step-time 0.30s; lr 1.01e-05; [resp] loss 15365.31; ppl 10.36; acc 84.31
+01/06/2026 00:03:25  [INFO] reporter; step 22000; step-time 0.32s; lr 9.84e-06; [resp] loss 15182.70; ppl 5.35; acc 86.27
+01/06/2026 00:03:53  [INFO] reporter; step 22100; step-time 0.28s; lr 9.60e-06; [resp] loss 3961.65; ppl 3.59; acc 87.65
+01/06/2026 00:04:25  [INFO] reporter; step 22200; step-time 0.32s; lr 9.36e-06; [resp] loss 16547.71; ppl 6.07; acc 85.52
+01/06/2026 00:04:53  [INFO] reporter; step 22300; step-time 0.28s; lr 9.12e-06; [resp] loss 7654.57; ppl 8.40; acc 84.45
+01/06/2026 00:05:24  [INFO] reporter; step 22400; step-time 0.31s; lr 8.88e-06; [resp] loss 15640.19; ppl 8.48; acc 84.79
+01/06/2026 00:05:58  [INFO] reporter; step 22500; step-time 0.35s; lr 8.64e-06; [resp] loss 30100.50; ppl 8.29; acc 84.25
+01/06/2026 00:06:29  [INFO] reporter; step 22600; step-time 0.30s; lr 8.40e-06; [resp] loss 10742.63; ppl 4.63; acc 87.13
+01/06/2026 00:06:56  [INFO] reporter; step 22700; step-time 0.28s; lr 8.16e-06; [resp] loss 8026.13; ppl 13.32; acc 82.26
+01/06/2026 00:07:24  [INFO] reporter; step 22800; step-time 0.28s; lr 7.92e-06; [resp] loss 4167.50; ppl 3.84; acc 87.03
+01/06/2026 00:07:52  [INFO] reporter; step 22900; step-time 0.28s; lr 7.68e-06; [resp] loss 6484.65; ppl 8.10; acc 85.58
+01/06/2026 00:08:23  [INFO] reporter; step 23000; step-time 0.31s; lr 7.44e-06; [resp] loss 18122.66; ppl 8.32; acc 84.56
+01/06/2026 00:08:54  [INFO] reporter; step 23100; step-time 0.31s; lr 7.21e-06; [resp] loss 13017.47; ppl 4.97; acc 86.65
+01/06/2026 00:09:25  [INFO] reporter; step 23200; step-time 0.31s; lr 6.97e-06; [resp] loss 13471.01; ppl 5.94; acc 85.95
+01/06/2026 00:09:57  [INFO] reporter; step 23300; step-time 0.31s; lr 6.73e-06; [resp] loss 12270.13; ppl 5.51; acc 86.00
+01/06/2026 00:10:28  [INFO] reporter; step 23400; step-time 0.31s; lr 6.49e-06; [resp] loss 18183.48; ppl 7.30; acc 85.46
+01/06/2026 00:11:00  [INFO] runner; done 9/20 epoch
+01/06/2026 00:11:02  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch9
+01/06/2026 00:11:36  [INFO] reporter; [Validation] [resp] loss 86566.68; ppl 5.59; acc 89.41
+01/06/2026 00:11:37  [INFO] reporter; step 23500; step-time 0.33s; lr 6.25e-06; [resp] loss 18809.94; ppl 6.32; acc 85.52
+01/06/2026 00:12:06  [INFO] reporter; step 23600; step-time 0.30s; lr 6.01e-06; [resp] loss 11228.57; ppl 7.32; acc 85.77
+01/06/2026 00:12:35  [INFO] reporter; step 23700; step-time 0.29s; lr 5.77e-06; [resp] loss 9772.81; ppl 8.07; acc 85.17
+01/06/2026 00:13:04  [INFO] reporter; step 23800; step-time 0.29s; lr 5.53e-06; [resp] loss 12688.39; ppl 15.04; acc 82.10
+01/06/2026 00:13:38  [INFO] reporter; step 23900; step-time 0.35s; lr 5.29e-06; [resp] loss 26362.64; ppl 6.35; acc 85.74
+01/06/2026 00:14:08  [INFO] reporter; step 24000; step-time 0.29s; lr 5.05e-06; [resp] loss 8886.88; ppl 5.15; acc 85.97
+01/06/2026 00:14:40  [INFO] reporter; step 24100; step-time 0.32s; lr 4.81e-06; [resp] loss 21265.22; ppl 7.70; acc 84.61
+01/06/2026 00:15:11  [INFO] reporter; step 24200; step-time 0.31s; lr 4.57e-06; [resp] loss 12715.61; ppl 4.09; acc 87.41
+01/06/2026 00:15:41  [INFO] reporter; step 24300; step-time 0.29s; lr 4.33e-06; [resp] loss 10336.62; ppl 6.18; acc 85.30
+01/06/2026 00:16:12  [INFO] reporter; step 24400; step-time 0.31s; lr 4.09e-06; [resp] loss 13957.13; ppl 6.28; acc 86.43
+01/06/2026 00:16:43  [INFO] reporter; step 24500; step-time 0.31s; lr 3.85e-06; [resp] loss 13583.45; ppl 7.20; acc 84.95
+01/06/2026 00:17:16  [INFO] reporter; step 24600; step-time 0.33s; lr 3.61e-06; [resp] loss 19518.12; ppl 6.98; acc 85.13
+01/06/2026 00:17:47  [INFO] reporter; step 24700; step-time 0.31s; lr 3.38e-06; [resp] loss 13220.76; ppl 5.00; acc 86.96
+01/06/2026 00:18:15  [INFO] reporter; step 24800; step-time 0.28s; lr 3.14e-06; [resp] loss 4957.69; ppl 4.95; acc 86.84
+01/06/2026 00:18:48  [INFO] reporter; step 24900; step-time 0.33s; lr 2.90e-06; [resp] loss 21204.92; ppl 6.76; acc 85.56
+01/06/2026 00:19:15  [INFO] reporter; step 25000; step-time 0.28s; lr 2.66e-06; [resp] loss 4593.72; ppl 4.40; acc 87.35
+01/06/2026 00:19:48  [INFO] reporter; step 25100; step-time 0.32s; lr 2.42e-06; [resp] loss 21530.01; ppl 7.67; acc 85.19
+01/06/2026 00:20:16  [INFO] reporter; step 25200; step-time 0.29s; lr 2.18e-06; [resp] loss 7924.28; ppl 5.50; acc 86.49
+01/06/2026 00:20:45  [INFO] reporter; step 25300; step-time 0.28s; lr 1.94e-06; [resp] loss 9502.47; ppl 11.39; acc 84.18
+01/06/2026 00:21:16  [INFO] reporter; step 25400; step-time 0.31s; lr 1.70e-06; [resp] loss 15020.30; ppl 7.05; acc 85.15
+01/06/2026 00:21:45  [INFO] reporter; step 25500; step-time 0.29s; lr 1.46e-06; [resp] loss 9429.06; ppl 6.39; acc 86.07
+01/06/2026 00:22:15  [INFO] reporter; step 25600; step-time 0.30s; lr 1.22e-06; [resp] loss 9178.96; ppl 5.43; acc 86.16
+01/06/2026 00:22:43  [INFO] reporter; step 25700; step-time 0.29s; lr 9.81e-07; [resp] loss 7515.75; ppl 6.19; acc 86.78
+01/06/2026 00:23:15  [INFO] reporter; step 25800; step-time 0.31s; lr 7.42e-07; [resp] loss 14738.74; ppl 6.50; acc 85.61
+01/06/2026 00:23:44  [INFO] reporter; step 25900; step-time 0.29s; lr 5.03e-07; [resp] loss 10453.83; ppl 6.87; acc 85.60
+01/06/2026 00:24:15  [INFO] reporter; step 26000; step-time 0.31s; lr 2.63e-07; [resp] loss 11498.83; ppl 5.36; acc 86.73
+01/06/2026 00:24:46  [INFO] reporter; step 26100; step-time 0.31s; lr 2.39e-08; [resp] loss 12845.94; ppl 5.01; acc 86.70
+01/06/2026 00:24:49  [INFO] runner; done 10/20 epoch
+01/06/2026 00:24:52  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch10
+01/06/2026 00:25:26  [INFO] reporter; [Validation] [resp] loss 82058.41; ppl 5.11; acc 89.54
+01/06/2026 00:25:26  [INFO] runner; Switching to Stage 2 training...
+01/06/2026 00:25:26  [INFO] runner; Total training steps = 26110, warmup steps = 5222
+01/06/2026 00:26:10  [INFO] reporter; step 26200; step-time 0.48s; lr 5.17e-07; [resp] loss 8907.44; ppl 8.97; acc 84.41
+01/06/2026 00:27:09  [INFO] reporter; step 26300; step-time 0.58s; lr 1.09e-06; [resp] loss 25674.40; ppl 5.57; acc 86.43
+01/06/2026 00:28:00  [INFO] reporter; step 26400; step-time 0.52s; lr 1.67e-06; [resp] loss 9016.02; ppl 5.48; acc 87.02
+01/06/2026 00:28:51  [INFO] reporter; step 26500; step-time 0.51s; lr 2.24e-06; [resp] loss 8126.72; ppl 6.59; acc 85.68
+01/06/2026 00:29:42  [INFO] reporter; step 26600; step-time 0.51s; lr 2.82e-06; [resp] loss 9353.44; ppl 6.16; acc 86.63
+01/06/2026 00:30:36  [INFO] reporter; step 26700; step-time 0.55s; lr 3.39e-06; [resp] loss 15301.38; ppl 4.91; acc 86.12
+01/06/2026 00:31:30  [INFO] reporter; step 26800; step-time 0.53s; lr 3.96e-06; [resp] loss 13381.07; ppl 5.36; acc 86.59
+01/06/2026 00:32:22  [INFO] reporter; step 26900; step-time 0.52s; lr 4.54e-06; [resp] loss 10382.49; ppl 5.77; acc 86.34
+01/06/2026 00:33:10  [INFO] reporter; step 27000; step-time 0.49s; lr 5.11e-06; [resp] loss 3828.15; ppl 3.44; acc 89.74
+01/06/2026 00:34:01  [INFO] reporter; step 27100; step-time 0.51s; lr 5.69e-06; [resp] loss 10207.51; ppl 6.64; acc 86.86
+01/06/2026 00:34:52  [INFO] reporter; step 27200; step-time 0.51s; lr 6.26e-06; [resp] loss 6410.47; ppl 3.73; acc 89.56
+01/06/2026 00:35:47  [INFO] reporter; step 27300; step-time 0.54s; lr 6.84e-06; [resp] loss 16943.73; ppl 6.99; acc 88.80
+01/06/2026 00:36:41  [INFO] reporter; step 27400; step-time 0.55s; lr 7.41e-06; [resp] loss 18190.01; ppl 5.67; acc 90.20
+01/06/2026 00:37:30  [INFO] reporter; step 27500; step-time 0.49s; lr 7.99e-06; [resp] loss 5201.18; ppl 5.35; acc 90.16
+01/06/2026 00:38:21  [INFO] reporter; step 27600; step-time 0.51s; lr 8.56e-06; [resp] loss 9981.53; ppl 6.43; acc 89.33
+01/06/2026 00:39:14  [INFO] reporter; step 27700; step-time 0.53s; lr 9.13e-06; [resp] loss 10622.48; ppl 5.19; acc 90.28
+01/06/2026 00:40:04  [INFO] reporter; step 27800; step-time 0.50s; lr 9.71e-06; [resp] loss 6740.65; ppl 4.18; acc 91.81
+01/06/2026 00:40:57  [INFO] reporter; step 27900; step-time 0.52s; lr 1.03e-05; [resp] loss 12427.74; ppl 5.71; acc 89.83
+01/06/2026 00:41:52  [INFO] reporter; step 28000; step-time 0.55s; lr 1.09e-05; [resp] loss 12819.62; ppl 3.72; acc 92.03
+01/06/2026 00:42:45  [INFO] reporter; step 28100; step-time 0.53s; lr 1.14e-05; [resp] loss 13611.80; ppl 5.56; acc 91.10
+01/06/2026 00:43:38  [INFO] reporter; step 28200; step-time 0.53s; lr 1.20e-05; [resp] loss 10923.77; ppl 5.44; acc 92.12
+01/06/2026 00:44:30  [INFO] reporter; step 28300; step-time 0.53s; lr 1.26e-05; [resp] loss 9396.69; ppl 4.62; acc 92.49
+01/06/2026 00:45:22  [INFO] reporter; step 28400; step-time 0.52s; lr 1.32e-05; [resp] loss 10335.95; ppl 6.25; acc 91.86
+01/06/2026 00:46:16  [INFO] reporter; step 28500; step-time 0.54s; lr 1.37e-05; [resp] loss 11536.81; ppl 4.07; acc 92.92
+01/06/2026 00:47:08  [INFO] reporter; step 28600; step-time 0.52s; lr 1.43e-05; [resp] loss 8415.71; ppl 5.03; acc 92.59
+01/06/2026 00:48:06  [INFO] reporter; step 28700; step-time 0.58s; lr 1.49e-05; [resp] loss 18518.02; ppl 3.70; acc 94.47
+01/06/2026 00:48:16  [INFO] runner; done 11/20 epoch
+01/06/2026 00:48:21  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch11
+01/06/2026 00:48:55  [INFO] reporter; [Validation] [resp] loss 69189.68; ppl 3.96; acc 96.76
+01/06/2026 00:49:39  [INFO] reporter; step 28800; step-time 0.54s; lr 1.55e-05; [resp] loss 11049.51; ppl 3.57; acc 94.29
+01/06/2026 00:50:29  [INFO] reporter; step 28900; step-time 0.50s; lr 1.60e-05; [resp] loss 6336.49; ppl 5.20; acc 93.39
+01/06/2026 00:51:26  [INFO] reporter; step 29000; step-time 0.57s; lr 1.66e-05; [resp] loss 17102.76; ppl 3.59; acc 94.75
+01/06/2026 00:52:23  [INFO] reporter; step 29100; step-time 0.57s; lr 1.72e-05; [resp] loss 19904.97; ppl 4.77; acc 95.69
+01/06/2026 00:53:16  [INFO] reporter; step 29200; step-time 0.52s; lr 1.78e-05; [resp] loss 7128.25; ppl 3.18; acc 96.68
+01/06/2026 00:54:09  [INFO] reporter; step 29300; step-time 0.53s; lr 1.83e-05; [resp] loss 9060.37; ppl 4.31; acc 95.31
+01/06/2026 00:55:03  [INFO] reporter; step 29400; step-time 0.54s; lr 1.89e-05; [resp] loss 11880.07; ppl 3.78; acc 95.91
+01/06/2026 00:55:53  [INFO] reporter; step 29500; step-time 0.50s; lr 1.95e-05; [resp] loss 5156.40; ppl 3.91; acc 97.51
+01/06/2026 00:56:43  [INFO] reporter; step 29600; step-time 0.50s; lr 2.00e-05; [resp] loss 4218.46; ppl 3.90; acc 96.71
+01/06/2026 00:57:38  [INFO] reporter; step 29700; step-time 0.56s; lr 2.06e-05; [resp] loss 14490.04; ppl 3.70; acc 95.70
+01/06/2026 00:58:31  [INFO] reporter; step 29800; step-time 0.53s; lr 2.12e-05; [resp] loss 6667.65; ppl 2.93; acc 97.39
+01/06/2026 00:59:21  [INFO] reporter; step 29900; step-time 0.50s; lr 2.18e-05; [resp] loss 5062.66; ppl 3.69; acc 96.75
+01/06/2026 01:00:11  [INFO] reporter; step 30000; step-time 0.49s; lr 2.23e-05; [resp] loss 4645.45; ppl 4.48; acc 96.55
+01/06/2026 01:01:00  [INFO] reporter; step 30100; step-time 0.49s; lr 2.29e-05; [resp] loss 4517.63; ppl 4.29; acc 96.68
+01/06/2026 01:01:51  [INFO] reporter; step 30200; step-time 0.52s; lr 2.35e-05; [resp] loss 4908.80; ppl 2.52; acc 97.25
+01/06/2026 01:02:47  [INFO] reporter; step 30300; step-time 0.56s; lr 2.41e-05; [resp] loss 9314.60; ppl 2.59; acc 97.22
+01/06/2026 01:03:46  [INFO] reporter; step 30400; step-time 0.59s; lr 2.46e-05; [resp] loss 13668.89; ppl 2.43; acc 98.18
+01/06/2026 01:04:36  [INFO] reporter; step 30500; step-time 0.50s; lr 2.52e-05; [resp] loss 3549.34; ppl 2.60; acc 97.74
+01/06/2026 01:05:26  [INFO] reporter; step 30600; step-time 0.50s; lr 2.58e-05; [resp] loss 3770.67; ppl 3.37; acc 97.68
+01/06/2026 01:06:19  [INFO] reporter; step 30700; step-time 0.54s; lr 2.64e-05; [resp] loss 6825.76; ppl 2.48; acc 97.79
+01/06/2026 01:07:11  [INFO] reporter; step 30800; step-time 0.52s; lr 2.69e-05; [resp] loss 6229.19; ppl 3.00; acc 97.25
+01/06/2026 01:08:06  [INFO] reporter; step 30900; step-time 0.55s; lr 2.75e-05; [resp] loss 5536.60; ppl 1.96; acc 98.25
+01/06/2026 01:09:01  [INFO] reporter; step 31000; step-time 0.55s; lr 2.81e-05; [resp] loss 9960.77; ppl 2.88; acc 97.35
+01/06/2026 01:09:56  [INFO] reporter; step 31100; step-time 0.55s; lr 2.87e-05; [resp] loss 7138.28; ppl 2.26; acc 98.32
+01/06/2026 01:10:46  [INFO] reporter; step 31200; step-time 0.50s; lr 2.92e-05; [resp] loss 4140.61; ppl 3.19; acc 97.48
+01/06/2026 01:11:36  [INFO] reporter; step 31300; step-time 0.51s; lr 2.98e-05; [resp] loss 5082.11; ppl 3.40; acc 97.62
+01/06/2026 01:11:53  [INFO] runner; done 12/20 epoch
+01/06/2026 01:11:58  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch12
+01/06/2026 01:12:33  [INFO] reporter; [Validation] [resp] loss 36239.91; ppl 2.06; acc 98.52
+01/06/2026 01:13:06  [INFO] reporter; step 31400; step-time 0.50s; lr 2.99e-05; [resp] loss 3573.66; ppl 2.39; acc 98.31
+01/06/2026 01:13:55  [INFO] reporter; step 31500; step-time 0.49s; lr 2.98e-05; [resp] loss 3794.22; ppl 3.40; acc 97.29
+01/06/2026 01:14:45  [INFO] reporter; step 31600; step-time 0.50s; lr 2.96e-05; [resp] loss 3146.02; ppl 2.17; acc 98.42
+01/06/2026 01:15:37  [INFO] reporter; step 31700; step-time 0.52s; lr 2.95e-05; [resp] loss 4815.85; ppl 2.47; acc 98.05
+01/06/2026 01:16:30  [INFO] reporter; step 31800; step-time 0.53s; lr 2.93e-05; [resp] loss 5773.29; ppl 2.48; acc 98.13
+01/06/2026 01:17:24  [INFO] reporter; step 31900; step-time 0.54s; lr 2.92e-05; [resp] loss 7657.03; ppl 2.87; acc 97.85
+01/06/2026 01:18:20  [INFO] reporter; step 32000; step-time 0.56s; lr 2.90e-05; [resp] loss 11246.12; ppl 2.50; acc 97.86
+01/06/2026 01:19:14  [INFO] reporter; step 32100; step-time 0.54s; lr 2.89e-05; [resp] loss 5790.25; ppl 2.10; acc 98.30
+01/06/2026 01:20:08  [INFO] reporter; step 32200; step-time 0.54s; lr 2.88e-05; [resp] loss 5570.27; ppl 1.97; acc 98.39
+01/06/2026 01:21:05  [INFO] reporter; step 32300; step-time 0.57s; lr 2.86e-05; [resp] loss 9115.11; ppl 2.08; acc 98.37
+01/06/2026 01:21:54  [INFO] reporter; step 32400; step-time 0.49s; lr 2.85e-05; [resp] loss 2624.10; ppl 2.33; acc 98.39
+01/06/2026 01:22:44  [INFO] reporter; step 32500; step-time 0.49s; lr 2.83e-05; [resp] loss 2847.51; ppl 2.51; acc 98.55
+01/06/2026 01:23:33  [INFO] reporter; step 32600; step-time 0.49s; lr 2.82e-05; [resp] loss 2411.04; ppl 2.18; acc 98.84
+01/06/2026 01:24:23  [INFO] reporter; step 32700; step-time 0.50s; lr 2.80e-05; [resp] loss 3862.48; ppl 2.67; acc 98.22
+01/06/2026 01:25:16  [INFO] reporter; step 32800; step-time 0.53s; lr 2.79e-05; [resp] loss 5961.05; ppl 2.24; acc 98.60
+01/06/2026 01:26:13  [INFO] reporter; step 32900; step-time 0.57s; lr 2.77e-05; [resp] loss 7364.21; ppl 1.84; acc 98.88
+01/06/2026 01:27:05  [INFO] reporter; step 33000; step-time 0.53s; lr 2.76e-05; [resp] loss 3931.25; ppl 2.02; acc 99.07
+01/06/2026 01:27:55  [INFO] reporter; step 33100; step-time 0.49s; lr 2.75e-05; [resp] loss 1636.04; ppl 1.70; acc 99.16
+01/06/2026 01:28:48  [INFO] reporter; step 33200; step-time 0.53s; lr 2.73e-05; [resp] loss 5242.84; ppl 2.19; acc 98.43
+01/06/2026 01:29:43  [INFO] reporter; step 33300; step-time 0.55s; lr 2.72e-05; [resp] loss 5921.77; ppl 1.91; acc 98.95
+01/06/2026 01:30:36  [INFO] reporter; step 33400; step-time 0.54s; lr 2.70e-05; [resp] loss 5815.18; ppl 2.23; acc 98.83
+01/06/2026 01:31:26  [INFO] reporter; step 33500; step-time 0.50s; lr 2.69e-05; [resp] loss 3820.59; ppl 2.46; acc 98.56
+01/06/2026 01:32:21  [INFO] reporter; step 33600; step-time 0.55s; lr 2.67e-05; [resp] loss 7575.21; ppl 2.17; acc 98.59
+01/06/2026 01:33:16  [INFO] reporter; step 33700; step-time 0.55s; lr 2.66e-05; [resp] loss 4869.73; ppl 1.69; acc 98.89
+01/06/2026 01:34:12  [INFO] reporter; step 33800; step-time 0.55s; lr 2.65e-05; [resp] loss 7217.03; ppl 2.17; acc 98.53
+01/06/2026 01:35:08  [INFO] reporter; step 33900; step-time 0.56s; lr 2.63e-05; [resp] loss 5715.76; ppl 1.73; acc 99.03
+01/06/2026 01:35:31  [INFO] runner; done 13/20 epoch
+01/06/2026 01:35:36  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch13
+01/06/2026 01:36:10  [INFO] reporter; [Validation] [resp] loss 24382.72; ppl 1.62; acc 99.05
+01/06/2026 01:36:42  [INFO] reporter; step 34000; step-time 0.54s; lr 2.62e-05; [resp] loss 5664.72; ppl 1.86; acc 98.89
+01/06/2026 01:37:35  [INFO] reporter; step 34100; step-time 0.54s; lr 2.60e-05; [resp] loss 5421.80; ppl 1.93; acc 98.82
+01/06/2026 01:38:29  [INFO] reporter; step 34200; step-time 0.54s; lr 2.59e-05; [resp] loss 5311.81; ppl 1.76; acc 98.85
+01/06/2026 01:39:25  [INFO] reporter; step 34300; step-time 0.56s; lr 2.57e-05; [resp] loss 4481.37; ppl 1.56; acc 99.13
+01/06/2026 01:40:16  [INFO] reporter; step 34400; step-time 0.50s; lr 2.56e-05; [resp] loss 2514.03; ppl 1.79; acc 99.03
+01/06/2026 01:41:09  [INFO] reporter; step 34500; step-time 0.53s; lr 2.55e-05; [resp] loss 4845.05; ppl 1.84; acc 99.05
+01/06/2026 01:42:01  [INFO] reporter; step 34600; step-time 0.52s; lr 2.53e-05; [resp] loss 2698.31; ppl 1.70; acc 99.10
+01/06/2026 01:42:53  [INFO] reporter; step 34700; step-time 0.52s; lr 2.52e-05; [resp] loss 3231.80; ppl 1.66; acc 98.98
+01/06/2026 01:43:44  [INFO] reporter; step 34800; step-time 0.51s; lr 2.50e-05; [resp] loss 3699.22; ppl 1.90; acc 99.05
+01/06/2026 01:44:41  [INFO] reporter; step 34900; step-time 0.57s; lr 2.49e-05; [resp] loss 6884.73; ppl 1.75; acc 98.87
+01/06/2026 01:45:34  [INFO] reporter; step 35000; step-time 0.53s; lr 2.47e-05; [resp] loss 2990.06; ppl 1.62; acc 99.23
+01/06/2026 01:46:26  [INFO] reporter; step 35100; step-time 0.52s; lr 2.46e-05; [resp] loss 3340.37; ppl 1.93; acc 99.19
+01/06/2026 01:47:15  [INFO] reporter; step 35200; step-time 0.49s; lr 2.44e-05; [resp] loss 2170.39; ppl 1.96; acc 98.95
+01/06/2026 01:48:08  [INFO] reporter; step 35300; step-time 0.52s; lr 2.43e-05; [resp] loss 5070.02; ppl 2.21; acc 98.65
+01/06/2026 01:49:01  [INFO] reporter; step 35400; step-time 0.53s; lr 2.42e-05; [resp] loss 4540.78; ppl 1.87; acc 98.92
+01/06/2026 01:49:56  [INFO] reporter; step 35500; step-time 0.54s; lr 2.40e-05; [resp] loss 6504.70; ppl 2.18; acc 98.67
+01/06/2026 01:50:48  [INFO] reporter; step 35600; step-time 0.53s; lr 2.39e-05; [resp] loss 2918.05; ppl 1.57; acc 99.21
+01/06/2026 01:51:39  [INFO] reporter; step 35700; step-time 0.51s; lr 2.37e-05; [resp] loss 3072.00; ppl 1.79; acc 98.94
+01/06/2026 01:52:31  [INFO] reporter; step 35800; step-time 0.52s; lr 2.36e-05; [resp] loss 1962.40; ppl 1.44; acc 99.38
+01/06/2026 01:53:26  [INFO] reporter; step 35900; step-time 0.55s; lr 2.34e-05; [resp] loss 5552.15; ppl 1.76; acc 99.20
+01/06/2026 01:54:23  [INFO] reporter; step 36000; step-time 0.56s; lr 2.33e-05; [resp] loss 4974.78; ppl 1.60; acc 99.14
+01/06/2026 01:55:20  [INFO] reporter; step 36100; step-time 0.57s; lr 2.32e-05; [resp] loss 7475.94; ppl 1.71; acc 99.08
+01/06/2026 01:56:09  [INFO] reporter; step 36200; step-time 0.49s; lr 2.30e-05; [resp] loss 630.42; ppl 1.23; acc 99.55
+01/06/2026 01:56:59  [INFO] reporter; step 36300; step-time 0.49s; lr 2.29e-05; [resp] loss 1897.52; ppl 1.84; acc 98.81
+01/06/2026 01:57:51  [INFO] reporter; step 36400; step-time 0.52s; lr 2.27e-05; [resp] loss 4392.15; ppl 2.03; acc 98.68
+01/06/2026 01:58:40  [INFO] reporter; step 36500; step-time 0.49s; lr 2.26e-05; [resp] loss 2207.01; ppl 2.04; acc 98.58
+01/06/2026 01:59:06  [INFO] runner; done 14/20 epoch
+01/06/2026 01:59:11  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch14
+01/06/2026 01:59:46  [INFO] reporter; [Validation] [resp] loss 34472.43; ppl 1.98; acc 98.92
+01/06/2026 02:00:08  [INFO] reporter; step 36600; step-time 0.49s; lr 2.24e-05; [resp] loss 1573.22; ppl 1.66; acc 99.19
+01/06/2026 02:01:02  [INFO] reporter; step 36700; step-time 0.53s; lr 2.23e-05; [resp] loss 3075.61; ppl 1.56; acc 99.18
+01/06/2026 02:01:57  [INFO] reporter; step 36800; step-time 0.56s; lr 2.21e-05; [resp] loss 6426.75; ppl 1.77; acc 99.17
+01/06/2026 02:02:50  [INFO] reporter; step 36900; step-time 0.53s; lr 2.20e-05; [resp] loss 3233.45; ppl 1.70; acc 99.31
+01/06/2026 02:03:43  [INFO] reporter; step 37000; step-time 0.52s; lr 2.19e-05; [resp] loss 2735.53; ppl 1.64; acc 99.23
+01/06/2026 02:04:32  [INFO] reporter; step 37100; step-time 0.49s; lr 2.17e-05; [resp] loss 383.68; ppl 1.13; acc 99.65
+01/06/2026 02:05:22  [INFO] reporter; step 37200; step-time 0.50s; lr 2.16e-05; [resp] loss 2113.01; ppl 1.66; acc 99.09
+01/06/2026 02:06:12  [INFO] reporter; step 37300; step-time 0.50s; lr 2.14e-05; [resp] loss 1354.23; ppl 1.45; acc 99.32
+01/06/2026 02:07:04  [INFO] reporter; step 37400; step-time 0.52s; lr 2.13e-05; [resp] loss 2832.23; ppl 1.73; acc 99.13
+01/06/2026 02:07:58  [INFO] reporter; step 37500; step-time 0.54s; lr 2.11e-05; [resp] loss 6555.20; ppl 1.91; acc 98.84
+01/06/2026 02:08:54  [INFO] reporter; step 37600; step-time 0.55s; lr 2.10e-05; [resp] loss 3626.47; ppl 1.47; acc 99.25
+01/06/2026 02:09:48  [INFO] reporter; step 37700; step-time 0.55s; lr 2.09e-05; [resp] loss 3010.12; ppl 1.40; acc 99.29
+01/06/2026 02:10:42  [INFO] reporter; step 37800; step-time 0.54s; lr 2.07e-05; [resp] loss 4469.12; ppl 1.63; acc 99.03
+01/06/2026 02:11:32  [INFO] reporter; step 37900; step-time 0.50s; lr 2.06e-05; [resp] loss 1716.76; ppl 1.61; acc 99.08
+01/06/2026 02:12:25  [INFO] reporter; step 38000; step-time 0.53s; lr 2.04e-05; [resp] loss 4777.51; ppl 2.08; acc 98.93
+01/06/2026 02:13:19  [INFO] reporter; step 38100; step-time 0.54s; lr 2.03e-05; [resp] loss 3213.10; ppl 1.55; acc 99.27
+01/06/2026 02:14:08  [INFO] reporter; step 38200; step-time 0.49s; lr 2.01e-05; [resp] loss 1313.05; ppl 1.53; acc 99.23
+01/06/2026 02:14:59  [INFO] reporter; step 38300; step-time 0.51s; lr 2.00e-05; [resp] loss 3046.49; ppl 1.78; acc 99.20
+01/06/2026 02:15:51  [INFO] reporter; step 38400; step-time 0.51s; lr 1.98e-05; [resp] loss 2987.41; ppl 1.85; acc 98.95
+01/06/2026 02:16:46  [INFO] reporter; step 38500; step-time 0.55s; lr 1.97e-05; [resp] loss 5671.49; ppl 1.84; acc 98.95
+01/06/2026 02:17:41  [INFO] reporter; step 38600; step-time 0.55s; lr 1.96e-05; [resp] loss 3183.17; ppl 1.41; acc 99.39
+01/06/2026 02:18:32  [INFO] reporter; step 38700; step-time 0.51s; lr 1.94e-05; [resp] loss 3383.47; ppl 1.99; acc 99.17
+01/06/2026 02:19:28  [INFO] reporter; step 38800; step-time 0.56s; lr 1.93e-05; [resp] loss 5223.18; ppl 1.63; acc 99.14
+01/06/2026 02:20:20  [INFO] reporter; step 38900; step-time 0.52s; lr 1.91e-05; [resp] loss 2866.64; ppl 1.55; acc 99.28
+01/06/2026 02:21:17  [INFO] reporter; step 39000; step-time 0.56s; lr 1.90e-05; [resp] loss 5366.26; ppl 1.51; acc 99.34
+01/06/2026 02:22:09  [INFO] reporter; step 39100; step-time 0.52s; lr 1.88e-05; [resp] loss 1796.43; ppl 1.39; acc 99.41
+01/06/2026 02:22:44  [INFO] runner; done 15/20 epoch
+01/06/2026 02:22:49  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch15
+01/06/2026 02:23:24  [INFO] reporter; [Validation] [resp] loss 27378.83; ppl 1.72; acc 99.22
+01/06/2026 02:23:41  [INFO] reporter; step 39200; step-time 0.53s; lr 1.87e-05; [resp] loss 2695.14; ppl 1.52; acc 99.30
+01/06/2026 02:24:35  [INFO] reporter; step 39300; step-time 0.54s; lr 1.86e-05; [resp] loss 4563.10; ppl 1.62; acc 99.25
+01/06/2026 02:25:29  [INFO] reporter; step 39400; step-time 0.55s; lr 1.84e-05; [resp] loss 3786.40; ppl 1.59; acc 99.18
+01/06/2026 02:26:23  [INFO] reporter; step 39500; step-time 0.54s; lr 1.83e-05; [resp] loss 2232.46; ppl 1.34; acc 99.47
+01/06/2026 02:27:13  [INFO] reporter; step 39600; step-time 0.50s; lr 1.81e-05; [resp] loss 1821.63; ppl 1.54; acc 99.38
+01/06/2026 02:28:04  [INFO] reporter; step 39700; step-time 0.51s; lr 1.80e-05; [resp] loss 1542.52; ppl 1.39; acc 99.27
+01/06/2026 02:28:58  [INFO] reporter; step 39800; step-time 0.54s; lr 1.78e-05; [resp] loss 4622.45; ppl 1.73; acc 99.00
+01/06/2026 02:29:50  [INFO] reporter; step 39900; step-time 0.53s; lr 1.77e-05; [resp] loss 1987.61; ppl 1.32; acc 99.42
+01/06/2026 02:30:43  [INFO] reporter; step 40000; step-time 0.53s; lr 1.76e-05; [resp] loss 3756.61; ppl 1.70; acc 99.11
+01/06/2026 02:31:33  [INFO] reporter; step 40100; step-time 0.50s; lr 1.74e-05; [resp] loss 1573.57; ppl 1.54; acc 99.26
+01/06/2026 02:32:26  [INFO] reporter; step 40200; step-time 0.53s; lr 1.73e-05; [resp] loss 2599.89; ppl 1.58; acc 99.21
+01/06/2026 02:33:16  [INFO] reporter; step 40300; step-time 0.50s; lr 1.71e-05; [resp] loss 2241.37; ppl 1.73; acc 99.24
+01/06/2026 02:34:06  [INFO] reporter; step 40400; step-time 0.50s; lr 1.70e-05; [resp] loss 1795.31; ppl 1.61; acc 99.31
+01/06/2026 02:34:58  [INFO] reporter; step 40500; step-time 0.53s; lr 1.68e-05; [resp] loss 1655.26; ppl 1.30; acc 99.49
+01/06/2026 02:35:50  [INFO] reporter; step 40600; step-time 0.52s; lr 1.67e-05; [resp] loss 2084.34; ppl 1.43; acc 99.41
+01/06/2026 02:36:43  [INFO] reporter; step 40700; step-time 0.53s; lr 1.65e-05; [resp] loss 1981.22; ppl 1.35; acc 99.41
+01/06/2026 02:37:38  [INFO] reporter; step 40800; step-time 0.55s; lr 1.64e-05; [resp] loss 2927.22; ppl 1.41; acc 99.35
+01/06/2026 02:38:30  [INFO] reporter; step 40900; step-time 0.51s; lr 1.63e-05; [resp] loss 1658.00; ppl 1.40; acc 99.41
+01/06/2026 02:39:23  [INFO] reporter; step 41000; step-time 0.53s; lr 1.61e-05; [resp] loss 2321.44; ppl 1.42; acc 99.40
+01/06/2026 02:40:16  [INFO] reporter; step 41100; step-time 0.54s; lr 1.60e-05; [resp] loss 3197.96; ppl 1.54; acc 99.30
+01/06/2026 02:41:07  [INFO] reporter; step 41200; step-time 0.51s; lr 1.58e-05; [resp] loss 2126.24; ppl 1.64; acc 99.05
+01/06/2026 02:42:00  [INFO] reporter; step 41300; step-time 0.53s; lr 1.57e-05; [resp] loss 2577.91; ppl 1.52; acc 99.32
+01/06/2026 02:42:56  [INFO] reporter; step 41400; step-time 0.56s; lr 1.55e-05; [resp] loss 4844.26; ppl 1.62; acc 99.27
+01/06/2026 02:43:55  [INFO] reporter; step 41500; step-time 0.59s; lr 1.54e-05; [resp] loss 8178.43; ppl 1.61; acc 99.16
+01/06/2026 02:44:47  [INFO] reporter; step 41600; step-time 0.52s; lr 1.53e-05; [resp] loss 1613.03; ppl 1.34; acc 99.52
+01/06/2026 02:45:40  [INFO] reporter; step 41700; step-time 0.53s; lr 1.51e-05; [resp] loss 2263.93; ppl 1.40; acc 99.46
+01/06/2026 02:46:23  [INFO] runner; done 16/20 epoch
+01/06/2026 02:46:28  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch16
+01/06/2026 02:47:02  [INFO] reporter; [Validation] [resp] loss 30352.89; ppl 1.83; acc 99.13
+01/06/2026 02:47:17  [INFO] reporter; step 41800; step-time 0.58s; lr 1.50e-05; [resp] loss 5769.62; ppl 1.50; acc 99.35
+01/06/2026 02:48:08  [INFO] reporter; step 41900; step-time 0.51s; lr 1.48e-05; [resp] loss 1860.52; ppl 1.53; acc 99.34
+01/06/2026 02:49:07  [INFO] reporter; step 42000; step-time 0.59s; lr 1.47e-05; [resp] loss 4483.94; ppl 1.31; acc 99.47
+01/06/2026 02:50:02  [INFO] reporter; step 42100; step-time 0.55s; lr 1.45e-05; [resp] loss 2449.30; ppl 1.33; acc 99.52
+01/06/2026 02:51:00  [INFO] reporter; step 42200; step-time 0.58s; lr 1.44e-05; [resp] loss 4860.01; ppl 1.41; acc 99.25
+01/06/2026 02:51:56  [INFO] reporter; step 42300; step-time 0.55s; lr 1.42e-05; [resp] loss 2767.96; ppl 1.32; acc 99.51
+01/06/2026 02:52:48  [INFO] reporter; step 42400; step-time 0.52s; lr 1.41e-05; [resp] loss 1797.44; ppl 1.41; acc 99.28
+01/06/2026 02:53:38  [INFO] reporter; step 42500; step-time 0.51s; lr 1.40e-05; [resp] loss 1386.62; ppl 1.39; acc 99.53
+01/06/2026 02:54:32  [INFO] reporter; step 42600; step-time 0.53s; lr 1.38e-05; [resp] loss 1662.09; ppl 1.28; acc 99.59
+01/06/2026 02:55:26  [INFO] reporter; step 42700; step-time 0.55s; lr 1.37e-05; [resp] loss 3391.24; ppl 1.50; acc 99.43
+01/06/2026 02:56:16  [INFO] reporter; step 42800; step-time 0.50s; lr 1.35e-05; [resp] loss 2251.30; ppl 1.88; acc 99.24
+01/06/2026 02:57:06  [INFO] reporter; step 42900; step-time 0.50s; lr 1.34e-05; [resp] loss 1031.02; ppl 1.35; acc 99.51
+01/06/2026 02:57:56  [INFO] reporter; step 43000; step-time 0.50s; lr 1.32e-05; [resp] loss 1039.71; ppl 1.33; acc 99.67
+01/06/2026 02:58:49  [INFO] reporter; step 43100; step-time 0.53s; lr 1.31e-05; [resp] loss 2102.84; ppl 1.45; acc 99.47
+01/06/2026 02:59:38  [INFO] reporter; step 43200; step-time 0.49s; lr 1.30e-05; [resp] loss 195.77; ppl 1.06; acc 99.88
+01/06/2026 03:00:34  [INFO] reporter; step 43300; step-time 0.55s; lr 1.28e-05; [resp] loss 4327.84; ppl 1.57; acc 99.21
+01/06/2026 03:01:28  [INFO] reporter; step 43400; step-time 0.54s; lr 1.27e-05; [resp] loss 2078.71; ppl 1.30; acc 99.53
+01/06/2026 03:02:25  [INFO] reporter; step 43500; step-time 0.57s; lr 1.25e-05; [resp] loss 6252.52; ppl 1.61; acc 99.25
+01/06/2026 03:03:18  [INFO] reporter; step 43600; step-time 0.52s; lr 1.24e-05; [resp] loss 1079.74; ppl 1.20; acc 99.56
+01/06/2026 03:04:08  [INFO] reporter; step 43700; step-time 0.50s; lr 1.22e-05; [resp] loss 1084.37; ppl 1.32; acc 99.51
+01/06/2026 03:04:59  [INFO] reporter; step 43800; step-time 0.52s; lr 1.21e-05; [resp] loss 1853.81; ppl 1.42; acc 99.44
+01/06/2026 03:05:48  [INFO] reporter; step 43900; step-time 0.49s; lr 1.19e-05; [resp] loss 824.09; ppl 1.30; acc 99.39
+01/06/2026 03:06:41  [INFO] reporter; step 44000; step-time 0.52s; lr 1.18e-05; [resp] loss 2260.32; ppl 1.44; acc 99.42
+01/06/2026 03:07:32  [INFO] reporter; step 44100; step-time 0.52s; lr 1.17e-05; [resp] loss 1270.45; ppl 1.28; acc 99.53
+01/06/2026 03:08:25  [INFO] reporter; step 44200; step-time 0.53s; lr 1.15e-05; [resp] loss 3118.67; ppl 1.57; acc 99.27
+01/06/2026 03:09:17  [INFO] reporter; step 44300; step-time 0.51s; lr 1.14e-05; [resp] loss 2401.50; ppl 1.65; acc 99.50
+01/06/2026 03:10:02  [INFO] runner; done 17/20 epoch
+01/06/2026 03:10:07  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch17
+01/06/2026 03:10:41  [INFO] reporter; [Validation] [resp] loss 34865.08; ppl 2.00; acc 99.21
+01/06/2026 03:10:48  [INFO] reporter; step 44400; step-time 0.53s; lr 1.12e-05; [resp] loss 2008.58; ppl 1.36; acc 99.56
+01/06/2026 03:11:39  [INFO] reporter; step 44500; step-time 0.51s; lr 1.11e-05; [resp] loss 403.80; ppl 1.09; acc 99.80
+01/06/2026 03:12:28  [INFO] reporter; step 44600; step-time 0.49s; lr 1.09e-05; [resp] loss 215.22; ppl 1.07; acc 99.94
+01/06/2026 03:13:23  [INFO] reporter; step 44700; step-time 0.54s; lr 1.08e-05; [resp] loss 4909.90; ppl 1.63; acc 99.26
+01/06/2026 03:14:16  [INFO] reporter; step 44800; step-time 0.53s; lr 1.07e-05; [resp] loss 3427.30; ppl 1.56; acc 99.37
+01/06/2026 03:15:06  [INFO] reporter; step 44900; step-time 0.50s; lr 1.05e-05; [resp] loss 904.24; ppl 1.29; acc 99.64
+01/06/2026 03:16:00  [INFO] reporter; step 45000; step-time 0.55s; lr 1.04e-05; [resp] loss 2220.04; ppl 1.32; acc 99.40
+01/06/2026 03:16:57  [INFO] reporter; step 45100; step-time 0.56s; lr 1.02e-05; [resp] loss 3179.10; ppl 1.34; acc 99.45
+01/06/2026 03:17:50  [INFO] reporter; step 45200; step-time 0.53s; lr 1.01e-05; [resp] loss 1130.68; ppl 1.19; acc 99.66
+01/06/2026 03:18:39  [INFO] reporter; step 45300; step-time 0.49s; lr 9.94e-06; [resp] loss 284.11; ppl 1.09; acc 99.82
+01/06/2026 03:19:34  [INFO] reporter; step 45400; step-time 0.55s; lr 9.80e-06; [resp] loss 2314.25; ppl 1.27; acc 99.56
+01/06/2026 03:20:26  [INFO] reporter; step 45500; step-time 0.52s; lr 9.65e-06; [resp] loss 1517.65; ppl 1.34; acc 99.54
+01/06/2026 03:21:19  [INFO] reporter; step 45600; step-time 0.53s; lr 9.51e-06; [resp] loss 2868.53; ppl 1.50; acc 99.51
+01/06/2026 03:22:11  [INFO] reporter; step 45700; step-time 0.51s; lr 9.36e-06; [resp] loss 710.49; ppl 1.15; acc 99.73
+01/06/2026 03:23:02  [INFO] reporter; step 45800; step-time 0.52s; lr 9.22e-06; [resp] loss 1577.06; ppl 1.38; acc 99.47
+01/06/2026 03:23:55  [INFO] reporter; step 45900; step-time 0.53s; lr 9.08e-06; [resp] loss 3308.98; ppl 1.52; acc 99.24
+01/06/2026 03:24:51  [INFO] reporter; step 46000; step-time 0.55s; lr 8.93e-06; [resp] loss 4835.74; ppl 1.56; acc 99.30
+01/06/2026 03:25:42  [INFO] reporter; step 46100; step-time 0.51s; lr 8.79e-06; [resp] loss 1843.93; ppl 1.46; acc 99.51
+01/06/2026 03:26:40  [INFO] reporter; step 46200; step-time 0.58s; lr 8.65e-06; [resp] loss 5061.73; ppl 1.42; acc 99.47
+01/06/2026 03:27:35  [INFO] reporter; step 46300; step-time 0.55s; lr 8.50e-06; [resp] loss 3229.20; ppl 1.42; acc 99.43
+01/06/2026 03:28:30  [INFO] reporter; step 46400; step-time 0.55s; lr 8.36e-06; [resp] loss 4534.10; ppl 1.63; acc 99.26
+01/06/2026 03:29:23  [INFO] reporter; step 46500; step-time 0.52s; lr 8.22e-06; [resp] loss 2586.31; ppl 1.54; acc 99.33
+01/06/2026 03:30:13  [INFO] reporter; step 46600; step-time 0.50s; lr 8.07e-06; [resp] loss 890.47; ppl 1.27; acc 99.47
+01/06/2026 03:31:05  [INFO] reporter; step 46700; step-time 0.52s; lr 7.93e-06; [resp] loss 1897.52; ppl 1.43; acc 99.29
+01/06/2026 03:31:59  [INFO] reporter; step 46800; step-time 0.54s; lr 7.78e-06; [resp] loss 2787.73; ppl 1.44; acc 99.33
+01/06/2026 03:32:51  [INFO] reporter; step 46900; step-time 0.52s; lr 7.64e-06; [resp] loss 1507.01; ppl 1.33; acc 99.34
+01/06/2026 03:33:40  [INFO] runner; done 18/20 epoch
+01/06/2026 03:33:45  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch18
+01/06/2026 03:34:19  [INFO] reporter; [Validation] [resp] loss 36578.66; ppl 2.07; acc 99.11
+01/06/2026 03:34:20  [INFO] reporter; step 47000; step-time 0.50s; lr 7.50e-06; [resp] loss 1230.65; ppl 1.34; acc 99.53
+01/06/2026 03:35:15  [INFO] reporter; step 47100; step-time 0.55s; lr 7.35e-06; [resp] loss 2202.97; ppl 1.29; acc 99.66
+01/06/2026 03:36:07  [INFO] reporter; step 47200; step-time 0.52s; lr 7.21e-06; [resp] loss 1252.90; ppl 1.28; acc 99.49
+01/06/2026 03:36:56  [INFO] reporter; step 47300; step-time 0.49s; lr 7.07e-06; [resp] loss 1366.81; ppl 1.55; acc 99.16
+01/06/2026 03:37:47  [INFO] reporter; step 47400; step-time 0.51s; lr 6.92e-06; [resp] loss 1616.96; ppl 1.37; acc 99.44
+01/06/2026 03:38:39  [INFO] reporter; step 47500; step-time 0.52s; lr 6.78e-06; [resp] loss 887.95; ppl 1.14; acc 99.73
+01/06/2026 03:39:31  [INFO] reporter; step 47600; step-time 0.52s; lr 6.64e-06; [resp] loss 1947.65; ppl 1.31; acc 99.50
+01/06/2026 03:40:28  [INFO] reporter; step 47700; step-time 0.57s; lr 6.49e-06; [resp] loss 4276.52; ppl 1.40; acc 99.32
+01/06/2026 03:41:19  [INFO] reporter; step 47800; step-time 0.51s; lr 6.35e-06; [resp] loss 884.97; ppl 1.22; acc 99.68
+01/06/2026 03:42:13  [INFO] reporter; step 47900; step-time 0.54s; lr 6.20e-06; [resp] loss 2526.50; ppl 1.39; acc 99.50
+01/06/2026 03:43:03  [INFO] reporter; step 48000; step-time 0.50s; lr 6.06e-06; [resp] loss 525.23; ppl 1.13; acc 99.70
+01/06/2026 03:43:56  [INFO] reporter; step 48100; step-time 0.53s; lr 5.92e-06; [resp] loss 895.35; ppl 1.14; acc 99.70
+01/06/2026 03:44:50  [INFO] reporter; step 48200; step-time 0.54s; lr 5.77e-06; [resp] loss 1513.56; ppl 1.20; acc 99.66
+01/06/2026 03:45:46  [INFO] reporter; step 48300; step-time 0.55s; lr 5.63e-06; [resp] loss 2916.78; ppl 1.37; acc 99.45
+01/06/2026 03:46:44  [INFO] reporter; step 48400; step-time 0.58s; lr 5.49e-06; [resp] loss 4483.59; ppl 1.36; acc 99.53
+01/06/2026 03:47:36  [INFO] reporter; step 48500; step-time 0.53s; lr 5.34e-06; [resp] loss 1157.52; ppl 1.21; acc 99.69
+01/06/2026 03:48:26  [INFO] reporter; step 48600; step-time 0.50s; lr 5.20e-06; [resp] loss 500.09; ppl 1.15; acc 99.73
+01/06/2026 03:49:21  [INFO] reporter; step 48700; step-time 0.55s; lr 5.06e-06; [resp] loss 2248.58; ppl 1.30; acc 99.58
+01/06/2026 03:50:15  [INFO] reporter; step 48800; step-time 0.54s; lr 4.91e-06; [resp] loss 2344.94; ppl 1.35; acc 99.53
+01/06/2026 03:51:08  [INFO] reporter; step 48900; step-time 0.53s; lr 4.77e-06; [resp] loss 865.09; ppl 1.14; acc 99.77
+01/06/2026 03:52:00  [INFO] reporter; step 49000; step-time 0.53s; lr 4.62e-06; [resp] loss 3266.87; ppl 1.51; acc 99.34
+01/06/2026 03:52:55  [INFO] reporter; step 49100; step-time 0.55s; lr 4.48e-06; [resp] loss 3165.86; ppl 1.36; acc 99.46
+01/06/2026 03:53:44  [INFO] reporter; step 49200; step-time 0.49s; lr 4.34e-06; [resp] loss 864.02; ppl 1.32; acc 99.71
+01/06/2026 03:54:36  [INFO] reporter; step 49300; step-time 0.52s; lr 4.19e-06; [resp] loss 1775.13; ppl 1.29; acc 99.61
+01/06/2026 03:55:27  [INFO] reporter; step 49400; step-time 0.51s; lr 4.05e-06; [resp] loss 1106.44; ppl 1.24; acc 99.71
+01/06/2026 03:56:17  [INFO] reporter; step 49500; step-time 0.50s; lr 3.91e-06; [resp] loss 847.44; ppl 1.24; acc 99.72
+01/06/2026 03:57:08  [INFO] reporter; step 49600; step-time 0.52s; lr 3.76e-06; [resp] loss 669.48; ppl 1.14; acc 99.71
+01/06/2026 03:57:13  [INFO] runner; done 19/20 epoch
+01/06/2026 03:57:18  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch19
+01/06/2026 03:57:52  [INFO] reporter; [Validation] [resp] loss 42802.74; ppl 2.34; acc 99.21
+01/06/2026 03:58:39  [INFO] reporter; step 49700; step-time 0.52s; lr 3.62e-06; [resp] loss 628.49; ppl 1.11; acc 99.69
+01/06/2026 03:59:36  [INFO] reporter; step 49800; step-time 0.56s; lr 3.48e-06; [resp] loss 5582.28; ppl 1.53; acc 99.48
+01/06/2026 04:00:29  [INFO] reporter; step 49900; step-time 0.53s; lr 3.33e-06; [resp] loss 1536.59; ppl 1.28; acc 99.63
+01/06/2026 04:01:19  [INFO] reporter; step 50000; step-time 0.50s; lr 3.19e-06; [resp] loss 406.61; ppl 1.10; acc 99.88
+01/06/2026 04:02:08  [INFO] reporter; step 50100; step-time 0.49s; lr 3.04e-06; [resp] loss 164.57; ppl 1.05; acc 99.97
+01/06/2026 04:03:00  [INFO] reporter; step 50200; step-time 0.52s; lr 2.90e-06; [resp] loss 1854.83; ppl 1.35; acc 99.60
+01/06/2026 04:03:54  [INFO] reporter; step 50300; step-time 0.53s; lr 2.76e-06; [resp] loss 2607.06; ppl 1.39; acc 99.67
+01/06/2026 04:04:45  [INFO] reporter; step 50400; step-time 0.51s; lr 2.61e-06; [resp] loss 784.96; ppl 1.17; acc 99.69
+01/06/2026 04:05:36  [INFO] reporter; step 50500; step-time 0.51s; lr 2.47e-06; [resp] loss 1600.53; ppl 1.36; acc 99.61
+01/06/2026 04:06:29  [INFO] reporter; step 50600; step-time 0.53s; lr 2.33e-06; [resp] loss 2467.83; ppl 1.37; acc 99.46
+01/06/2026 04:07:24  [INFO] reporter; step 50700; step-time 0.55s; lr 2.18e-06; [resp] loss 2222.00; ppl 1.25; acc 99.56
+01/06/2026 04:08:18  [INFO] reporter; step 50800; step-time 0.53s; lr 2.04e-06; [resp] loss 607.78; ppl 1.09; acc 99.81
+01/06/2026 04:09:12  [INFO] reporter; step 50900; step-time 0.55s; lr 1.90e-06; [resp] loss 3036.51; ppl 1.37; acc 99.44
+01/06/2026 04:10:03  [INFO] reporter; step 51000; step-time 0.51s; lr 1.75e-06; [resp] loss 1402.44; ppl 1.29; acc 99.50
+01/06/2026 04:10:52  [INFO] reporter; step 51100; step-time 0.49s; lr 1.61e-06; [resp] loss 658.08; ppl 1.24; acc 99.71
+01/06/2026 04:11:43  [INFO] reporter; step 51200; step-time 0.51s; lr 1.46e-06; [resp] loss 968.41; ppl 1.25; acc 99.73
+01/06/2026 04:12:40  [INFO] reporter; step 51300; step-time 0.57s; lr 1.32e-06; [resp] loss 3223.90; ppl 1.30; acc 99.62
+01/06/2026 04:13:34  [INFO] reporter; step 51400; step-time 0.54s; lr 1.18e-06; [resp] loss 2263.89; ppl 1.33; acc 99.58
+01/06/2026 04:14:29  [INFO] reporter; step 51500; step-time 0.55s; lr 1.03e-06; [resp] loss 2500.11; ppl 1.27; acc 99.66
+01/06/2026 04:15:22  [INFO] reporter; step 51600; step-time 0.53s; lr 8.90e-07; [resp] loss 1481.52; ppl 1.26; acc 99.64
+01/06/2026 04:16:13  [INFO] reporter; step 51700; step-time 0.51s; lr 7.47e-07; [resp] loss 882.22; ppl 1.18; acc 99.65
+01/06/2026 04:17:03  [INFO] reporter; step 51800; step-time 0.50s; lr 6.03e-07; [resp] loss 1155.27; ppl 1.32; acc 99.61
+01/06/2026 04:17:58  [INFO] reporter; step 51900; step-time 0.54s; lr 4.60e-07; [resp] loss 2900.55; ppl 1.43; acc 99.39
+01/06/2026 04:18:51  [INFO] reporter; step 52000; step-time 0.54s; lr 3.16e-07; [resp] loss 1961.75; ppl 1.30; acc 99.67
+01/06/2026 04:19:45  [INFO] reporter; step 52100; step-time 0.54s; lr 1.72e-07; [resp] loss 2173.05; ppl 1.33; acc 99.56
+01/06/2026 04:20:37  [INFO] reporter; step 52200; step-time 0.52s; lr 2.87e-08; [resp] loss 951.81; ppl 1.18; acc 99.69
+01/06/2026 04:20:47  [INFO] runner; done 20/20 epoch
+01/06/2026 04:20:51  [INFO] runner; Saved model checkpoint to experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/ckpt-epoch20
+01/06/2026 04:21:26  [INFO] reporter; [Validation] [resp] loss 41426.00; ppl 2.28; acc 99.20
+01/06/2026 04:21:28  [INFO] reader; Load encoded data from ./IEMOCAP/encoded_data.pkl
+01/06/2026 04:21:29  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/06/2026 04:21:29  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/06/2026 04:21:29  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/06/2026 04:21:29  [INFO] runner; {8}
+01/06/2026 04:21:29  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/06/2026 04:21:29  [INFO] runner; Synchronized config.vocab_size to 32110
+01/06/2026 04:21:32  [INFO] runner; TRAINED CHECKPOINT detected. Skipping weight initialization to protect trained parameters.
+01/06/2026 04:21:32  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/06/2026 04:29:01  [INFO] runner; Prediction Complete -> Acc: 0.4861, F1: 0.4679, Combined: 0.9541
+01/06/2026 04:29:04  [INFO] reader; Load encoded data from ./IEMOCAP/encoded_data.pkl
+01/06/2026 04:29:04  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/06/2026 04:29:04  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/06/2026 04:29:04  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/06/2026 04:29:04  [INFO] runner; {8}
+01/06/2026 04:29:04  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/06/2026 04:29:04  [INFO] runner; Synchronized config.vocab_size to 32110
+01/06/2026 04:29:08  [INFO] runner; TRAINED CHECKPOINT detected. Skipping weight initialization to protect trained parameters.
+01/06/2026 04:29:08  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/06/2026 04:36:36  [INFO] runner; Prediction Complete -> Acc: 0.6704, F1: 0.6733, Combined: 1.3437
+01/06/2026 04:36:40  [INFO] reader; Load encoded data from ./IEMOCAP/encoded_data.pkl
+01/06/2026 04:36:41  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/06/2026 04:36:41  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/06/2026 04:36:41  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/06/2026 04:36:41  [INFO] runner; {8}
+01/06/2026 04:36:41  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/06/2026 04:36:41  [INFO] runner; Synchronized config.vocab_size to 32110
+01/06/2026 04:36:44  [INFO] runner; TRAINED CHECKPOINT detected. Skipping weight initialization to protect trained parameters.
+01/06/2026 04:36:44  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/06/2026 04:44:07  [INFO] runner; Prediction Complete -> Acc: 0.7289, F1: 0.7258, Combined: 1.4547
+01/06/2026 04:44:11  [INFO] reader; Load encoded data from ./IEMOCAP/encoded_data.pkl
+01/06/2026 04:44:11  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/06/2026 04:44:11  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/06/2026 04:44:11  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/06/2026 04:44:11  [INFO] runner; {8}
+01/06/2026 04:44:11  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/06/2026 04:44:11  [INFO] runner; Synchronized config.vocab_size to 32110
+01/06/2026 04:44:14  [INFO] runner; TRAINED CHECKPOINT detected. Skipping weight initialization to protect trained parameters.
+01/06/2026 04:44:15  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/06/2026 04:51:39  [INFO] runner; Prediction Complete -> Acc: 0.6808, F1: 0.6864, Combined: 1.3672
+01/06/2026 04:51:43  [INFO] reader; Load encoded data from ./IEMOCAP/encoded_data.pkl
+01/06/2026 04:51:43  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/06/2026 04:51:43  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/06/2026 04:51:43  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/06/2026 04:51:43  [INFO] runner; {8}
+01/06/2026 04:51:43  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/06/2026 04:51:43  [INFO] runner; Synchronized config.vocab_size to 32110
+01/06/2026 04:51:47  [INFO] runner; TRAINED CHECKPOINT detected. Skipping weight initialization to protect trained parameters.
+01/06/2026 04:51:47  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/06/2026 04:59:13  [INFO] runner; Prediction Complete -> Acc: 0.7696, F1: 0.7683, Combined: 1.5379
+01/06/2026 04:59:17  [INFO] reader; Load encoded data from ./IEMOCAP/encoded_data.pkl
+01/06/2026 04:59:18  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/06/2026 04:59:18  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/06/2026 04:59:18  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/06/2026 04:59:18  [INFO] runner; {8}
+01/06/2026 04:59:18  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/06/2026 04:59:18  [INFO] runner; Synchronized config.vocab_size to 32110
+01/06/2026 04:59:21  [INFO] runner; TRAINED CHECKPOINT detected. Skipping weight initialization to protect trained parameters.
+01/06/2026 04:59:21  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/06/2026 05:06:45  [INFO] runner; Prediction Complete -> Acc: 0.7363, F1: 0.7380, Combined: 1.4742
+01/06/2026 05:06:49  [INFO] reader; Load encoded data from ./IEMOCAP/encoded_data.pkl
+01/06/2026 05:06:49  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/06/2026 05:06:49  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/06/2026 05:06:49  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/06/2026 05:06:49  [INFO] runner; {8}
+01/06/2026 05:06:49  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/06/2026 05:06:49  [INFO] runner; Synchronized config.vocab_size to 32110
+01/06/2026 05:06:52  [INFO] runner; TRAINED CHECKPOINT detected. Skipping weight initialization to protect trained parameters.
+01/06/2026 05:06:53  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/06/2026 05:14:20  [INFO] runner; Prediction Complete -> Acc: 0.7523, F1: 0.7509, Combined: 1.5032
+01/06/2026 05:14:24  [INFO] reader; Load encoded data from ./IEMOCAP/encoded_data.pkl
+01/06/2026 05:14:24  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/06/2026 05:14:24  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/06/2026 05:14:24  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/06/2026 05:14:24  [INFO] runner; {8}
+01/06/2026 05:14:24  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/06/2026 05:14:24  [INFO] runner; Synchronized config.vocab_size to 32110
+01/06/2026 05:14:28  [INFO] runner; TRAINED CHECKPOINT detected. Skipping weight initialization to protect trained parameters.
+01/06/2026 05:14:28  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/06/2026 05:21:52  [INFO] runner; Prediction Complete -> Acc: 0.7437, F1: 0.7447, Combined: 1.4884
+01/06/2026 05:21:56  [INFO] reader; Load encoded data from ./IEMOCAP/encoded_data.pkl
+01/06/2026 05:21:57  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/06/2026 05:21:57  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/06/2026 05:21:57  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/06/2026 05:21:57  [INFO] runner; {8}
+01/06/2026 05:21:57  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/06/2026 05:21:57  [INFO] runner; Synchronized config.vocab_size to 32110
+01/06/2026 05:22:00  [INFO] runner; TRAINED CHECKPOINT detected. Skipping weight initialization to protect trained parameters.
+01/06/2026 05:22:01  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/06/2026 05:29:27  [INFO] runner; Prediction Complete -> Acc: 0.7548, F1: 0.7554, Combined: 1.5101
+01/06/2026 05:29:31  [INFO] reader; Load encoded data from ./IEMOCAP/encoded_data.pkl
+01/06/2026 05:29:32  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/06/2026 05:29:32  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/06/2026 05:29:32  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/06/2026 05:29:32  [INFO] runner; {8}
+01/06/2026 05:29:32  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_iemocap_focal/iemocap-ws2-epoch20-gat2-imp32-fw1.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/06/2026 05:29:32  [INFO] runner; Synchronized config.vocab_size to 32110
+01/06/2026 05:29:35  [INFO] runner; TRAINED CHECKPOINT detected. Skipping weight initialization to protect trained parameters.
+01/06/2026 05:29:36  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/06/2026 05:37:01  [INFO] runner; Prediction Complete -> Acc: 0.7492, F1: 0.7498, Combined: 1.4990

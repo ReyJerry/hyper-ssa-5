@@ -1,0 +1,17 @@
+01/07/2026 09:13:49  [INFO] reader; Load encoded data from ./MELD-dev=test/encoded_data.pkl
+01/07/2026 09:13:50  [INFO] reader; New architecture fields missing. Patching data in-memory (List format)...
+01/07/2026 09:13:50  [INFO] reader; Patching data: Generating label histories AND speaker histories...
+01/07/2026 09:13:50  [INFO] reader; Data patched successfully: History fields (Label & Speaker) are now Lists aligned with window size.
+01/07/2026 09:13:50  [INFO] runner; {8}
+01/07/2026 09:13:50  [INFO] runner; Loading full configuration from experiment/experiments_gpu3_meld_focal/MELD-dev=test-ws2-epoch20-gat3-imp16-fw10.0-pw0.1-sw0.1-h14-h28-slr5e-05-lr3e-05-wr0.2-bs8-tav-es-opensmile-cW0.001/config.json
+01/07/2026 09:13:54  [INFO] runner; Fresh Train detected: Initializing custom decoder weights from bin...
+01/07/2026 09:13:55  [INFO] runner; Initializing Semantic Anchors (Emotion Embeddings)...
+01/07/2026 09:13:55  [INFO] runner; Total training steps = 13900, warmup steps = 2780
+01/07/2026 09:14:32  [INFO] reporter; step 100; step-time 0.37s; lr 1.80e-06; [resp] loss 1747489.31; ppl 136657329971323400538527105024.00; acc 45.82
+01/07/2026 09:15:06  [INFO] reporter; step 200; step-time 0.33s; lr 3.60e-06; [resp] loss 1815864.77; ppl 1451342122096645529465230268039168.00; acc 42.99
+01/07/2026 09:15:43  [INFO] reporter; step 300; step-time 0.37s; lr 5.40e-06; [resp] loss 1496504.61; ppl 4507895722233919978285826048.00; acc 46.11
+01/07/2026 09:16:19  [INFO] reporter; step 400; step-time 0.36s; lr 7.19e-06; [resp] loss 1719662.49; ppl 457135360480252925998457159680.00; acc 44.75
+01/07/2026 09:16:53  [INFO] reporter; step 500; step-time 0.35s; lr 8.99e-06; [resp] loss 1727518.74; ppl 164215820376113900325976408064.00; acc 44.75
+01/07/2026 09:17:29  [INFO] reporter; step 600; step-time 0.35s; lr 1.08e-05; [resp] loss 1311313.06; ppl 28709482179274763852054528.00; acc 45.64
+01/07/2026 09:18:03  [INFO] reporter; step 700; step-time 0.35s; lr 1.26e-05; [resp] loss 1632328.28; ppl 12088231759110238429989830656.00; acc 44.15
+01/07/2026 09:18:40  [INFO] reporter; step 800; step-time 0.37s; lr 1.44e-05; [resp] loss 1245403.61; ppl 14870787967912937259008.00; acc 43.80
